@@ -20,7 +20,7 @@ void Run(Entity entity)
 
 #### Parameters
 
-`entity` [Entity](frent/entity)<br>
+`entity` [Entity](./frent/entity)<br>
 
 ---
 

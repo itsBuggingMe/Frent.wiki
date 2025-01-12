@@ -14,8 +14,8 @@ public interface IUpdateComponent<TArg> : IComponent
 
 `TArg`<br>
 
-Implements [IComponent](frent/components/icomponent)<br>
-Attributes [VariadicAttribute](frent/variadic/generator/variadicattribute), [VariadicAttribute](frent/variadic/generator/variadicattribute)
+Implements [IComponent](./frent/components/icomponent)<br>
+Attributes [VariadicAttribute](./frent/variadic/generator/variadicattribute), [VariadicAttribute](./frent/variadic/generator/variadicattribute)
 
 ## Methods
 

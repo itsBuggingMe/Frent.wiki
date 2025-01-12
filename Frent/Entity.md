@@ -12,15 +12,15 @@ Represents an Entity; a collection of components of unqiue type
 public struct Entity
 ```
 
-Inheritance [Object](https://docs.microsoft.com/en-us/dotnet/api/system.object) → [ValueType](https://docs.microsoft.com/en-us/dotnet/api/system.valuetype) → [Entity](frent/entity)<br>
+Inheritance [Object](https://docs.microsoft.com/en-us/dotnet/api/system.object) → [ValueType](https://docs.microsoft.com/en-us/dotnet/api/system.valuetype) → [Entity](./frent/entity)<br>
 Implements [IEquatable&lt;Entity&gt;](https://docs.microsoft.com/en-us/dotnet/api/system.iequatable-1)<br>
-Attributes [NullableContextAttribute](https://docs.microsoft.com/en-us/dotnet/api/system.runtime.compilerservices.nullablecontextattribute), [NullableAttribute](https://docs.microsoft.com/en-us/dotnet/api/system.runtime.compilerservices.nullableattribute), [DebuggerDisplayAttribute](https://docs.microsoft.com/en-us/dotnet/api/system.diagnostics.debuggerdisplayattribute), [DebuggerTypeProxyAttribute](https://docs.microsoft.com/en-us/dotnet/api/system.diagnostics.debuggertypeproxyattribute)
+Attributes [NullableContextAttribute](./system/runtime/compilerservices/nullablecontextattribute), [NullableAttribute](./system/runtime/compilerservices/nullableattribute), [DebuggerDisplayAttribute](https://docs.microsoft.com/en-us/dotnet/api/system.diagnostics.debuggerdisplayattribute), [DebuggerTypeProxyAttribute](https://docs.microsoft.com/en-us/dotnet/api/system.diagnostics.debuggertypeproxyattribute)
 
 ## Properties
 
 ### **IsNull**
 
-Checks to see if this [Entity](frent/entity) instance is the null entity: ([Entity](frent/entity))
+Checks to see if this [Entity](./frent/entity) instance is the null entity: ([Entity](./frent/entity))
 
 ```csharp
 public bool IsNull { get; }
@@ -40,12 +40,12 @@ public World World { get; }
 
 #### Property Value
 
-[World](frent/world)<br>
+[World](./frent/world)<br>
 
 #### Exceptions
 
 [InvalidOperationException](https://docs.microsoft.com/en-us/dotnet/api/system.invalidoperationexception)<br>
-[Entity](frent/entity) is dead.
+[Entity](./frent/entity) is dead.
 
 ### **ComponentTypes**
 
@@ -62,7 +62,7 @@ ImmutableArray&lt;Type&gt;<br>
 #### Exceptions
 
 [InvalidOperationException](https://docs.microsoft.com/en-us/dotnet/api/system.invalidoperationexception)<br>
-[Entity](frent/entity) is dead.
+[Entity](./frent/entity) is dead.
 
 ### **TagTypes**
 
@@ -79,13 +79,13 @@ ImmutableArray&lt;Type&gt;<br>
 #### Exceptions
 
 [InvalidOperationException](https://docs.microsoft.com/en-us/dotnet/api/system.invalidoperationexception)<br>
-[Entity](frent/entity) is dead.
+[Entity](./frent/entity) is dead.
 
 ## Methods
 
 ### **Has&lt;T&gt;()**
 
-Checks to see if this [Entity](frent/entity) has a component of Type
+Checks to see if this [Entity](./frent/entity) has a component of Type
 
 ```csharp
 bool Has<T>()
@@ -103,7 +103,7 @@ if the entity has a component of , otherwise .
 
 ### **Has(Type)**
 
-Checks to see if this [Entity](frent/entity) has a component of Type `type`
+Checks to see if this [Entity](./frent/entity) has a component of Type `type`
 
 ```csharp
 bool Has(Type type)
@@ -121,7 +121,7 @@ if the entity has a component of `type`, otherwise .
 
 ### **Get&lt;T&gt;()**
 
-Gets this [Entity](frent/entity)'s component of type .
+Gets this [Entity](./frent/entity)'s component of type .
 
 ```csharp
 T& Get<T>()
@@ -140,14 +140,14 @@ A reference to the component in memory.
 #### Exceptions
 
 [InvalidOperationException](https://docs.microsoft.com/en-us/dotnet/api/system.invalidoperationexception)<br>
-[Entity](frent/entity) is dead.
+[Entity](./frent/entity) is dead.
 
-[ComponentNotFoundException&lt;T&gt;](frent/componentnotfoundexception-1)<br>
-[Entity](frent/entity) does not have component of type .
+[ComponentNotFoundException&lt;T&gt;](./frent/componentnotfoundexception-1)<br>
+[Entity](./frent/entity) does not have component of type .
 
 ### **Get(Type)**
 
-Gets this [Entity](frent/entity)'s component of type `type`.
+Gets this [Entity](./frent/entity)'s component of type `type`.
 
 ```csharp
 object Get(Type type)
@@ -166,14 +166,14 @@ The component of type `type`
 #### Exceptions
 
 [InvalidOperationException](https://docs.microsoft.com/en-us/dotnet/api/system.invalidoperationexception)<br>
-[Entity](frent/entity) is dead.
+[Entity](./frent/entity) is dead.
 
-[ComponentNotFoundException&lt;T&gt;](frent/componentnotfoundexception-1)<br>
-[Entity](frent/entity) does not have component of type `type`.
+[ComponentNotFoundException&lt;T&gt;](./frent/componentnotfoundexception-1)<br>
+[Entity](./frent/entity) does not have component of type `type`.
 
 ### **TryGet&lt;T&gt;(Ref`1&)**
 
-Attempts to get a component from an [Entity](frent/entity).
+Attempts to get a component from an [Entity](./frent/entity).
 
 ```csharp
 bool TryGet<T>(Ref`1& value)
@@ -197,11 +197,11 @@ if this entity has a component of type , otherwise .
 #### Exceptions
 
 [InvalidOperationException](https://docs.microsoft.com/en-us/dotnet/api/system.invalidoperationexception)<br>
-[Entity](frent/entity) is dead.
+[Entity](./frent/entity) is dead.
 
 ### **TryGet&lt;T&gt;(Boolean&)**
 
-Attempts to get a component from an [Entity](frent/entity).
+Attempts to get a component from an [Entity](./frent/entity).
 
 ```csharp
 T& TryGet<T>(Boolean& exists)
@@ -225,11 +225,11 @@ Potentially a reference to the component
 #### Exceptions
 
 [InvalidOperationException](https://docs.microsoft.com/en-us/dotnet/api/system.invalidoperationexception)<br>
-[Entity](frent/entity) is dead.
+[Entity](./frent/entity) is dead.
 
 ### **TryGet(Type, Object&)**
 
-Attempts to get a component from an [Entity](frent/entity).
+Attempts to get a component from an [Entity](./frent/entity).
 
 ```csharp
 bool TryGet(Type type, Object& value)
@@ -251,11 +251,11 @@ if this entity has a component of type `type`, otherwise .
 #### Exceptions
 
 [InvalidOperationException](https://docs.microsoft.com/en-us/dotnet/api/system.invalidoperationexception)<br>
-[Entity](frent/entity) is dead.
+[Entity](./frent/entity) is dead.
 
 ### **Add&lt;T&gt;(T&)**
 
-Adds a component to an [Entity](frent/entity)
+Adds a component to an [Entity](./frent/entity)
 
 ```csharp
 void Add<T>(T& component)
@@ -274,14 +274,14 @@ The component instance to add
 #### Exceptions
 
 [InvalidOperationException](https://docs.microsoft.com/en-us/dotnet/api/system.invalidoperationexception)<br>
-[Entity](frent/entity) is dead.
+[Entity](./frent/entity) is dead.
 
-[ComponentAlreadyExistsException&lt;T&gt;](frent/componentalreadyexistsexception-1)<br>
-[Entity](frent/entity) already has a component of type
+[ComponentAlreadyExistsException&lt;T&gt;](./frent/componentalreadyexistsexception-1)<br>
+[Entity](./frent/entity) already has a component of type
 
 ### **Add(Type, Object)**
 
-Add a component to an [Entity](frent/entity)
+Add a component to an [Entity](./frent/entity)
 
 ```csharp
 void Add(Type type, object component)
@@ -297,7 +297,7 @@ The component to add
 
 ### **Remove&lt;T&gt;()**
 
-Removes a component from an [Entity](frent/entity)
+Removes a component from an [Entity](./frent/entity)
 
 ```csharp
 void Remove<T>()
@@ -311,14 +311,14 @@ The type of component
 #### Exceptions
 
 [InvalidOperationException](https://docs.microsoft.com/en-us/dotnet/api/system.invalidoperationexception)<br>
-[Entity](frent/entity) is dead.
+[Entity](./frent/entity) is dead.
 
-[ComponentNotFoundException](frent/componentnotfoundexception)<br>
-[Entity](frent/entity) does not have component of type .
+[ComponentNotFoundException](./frent/componentnotfoundexception)<br>
+[Entity](./frent/entity) does not have component of type .
 
 ### **Remove(Type)**
 
-Removes a component from an [Entity](frent/entity)
+Removes a component from an [Entity](./frent/entity)
 
 ```csharp
 void Remove(Type type)
@@ -332,14 +332,14 @@ The type of component to remove
 #### Exceptions
 
 [InvalidOperationException](https://docs.microsoft.com/en-us/dotnet/api/system.invalidoperationexception)<br>
-[Entity](frent/entity) is dead.
+[Entity](./frent/entity) is dead.
 
-[ComponentNotFoundException](frent/componentnotfoundexception)<br>
-[Entity](frent/entity) does not have component of type `type`.
+[ComponentNotFoundException](./frent/componentnotfoundexception)<br>
+[Entity](./frent/entity) does not have component of type `type`.
 
 ### **Tagged&lt;T&gt;()**
 
-Checks whether this [Entity](frent/entity) has a specific tag, using a generic type parameter to represent the tag.
+Checks whether this [Entity](./frent/entity) has a specific tag, using a generic type parameter to represent the tag.
 
 ```csharp
 bool Tagged<T>()
@@ -353,16 +353,16 @@ The type used as the tag.
 #### Returns
 
 [Boolean](https://docs.microsoft.com/en-us/dotnet/api/system.boolean)<br>
-if the tag of type  has this [Entity](frent/entity); otherwise, .
+if the tag of type  has this [Entity](./frent/entity); otherwise, .
 
 #### Exceptions
 
 [InvalidOperationException](https://docs.microsoft.com/en-us/dotnet/api/system.invalidoperationexception)<br>
-Thrown if the [Entity](frent/entity) is not alive.
+Thrown if the [Entity](./frent/entity) is not alive.
 
 ### **Tagged(TagID)**
 
-Checks whether this [Entity](frent/entity) has a specific tag, using a [TagID](frent/core/tagid) to represent the tag.
+Checks whether this [Entity](./frent/entity) has a specific tag, using a [TagID](./frent/core/tagid) to represent the tag.
 
 ```csharp
 bool Tagged(TagID tagID)
@@ -370,22 +370,22 @@ bool Tagged(TagID tagID)
 
 #### Parameters
 
-`tagID` [TagID](frent/core/tagid)<br>
+`tagID` [TagID](./frent/core/tagid)<br>
 The identifier of the tag to check.
 
 #### Returns
 
 [Boolean](https://docs.microsoft.com/en-us/dotnet/api/system.boolean)<br>
-if the tag identified by `tagID` has this [Entity](frent/entity); otherwise, .
+if the tag identified by `tagID` has this [Entity](./frent/entity); otherwise, .
 
 #### Exceptions
 
 [InvalidOperationException](https://docs.microsoft.com/en-us/dotnet/api/system.invalidoperationexception)<br>
-Thrown if the [Entity](frent/entity) is not alive.
+Thrown if the [Entity](./frent/entity) is not alive.
 
 ### **Tagged(Type)**
 
-Checks whether this [Entity](frent/entity) has a specific tag, using a [Type](https://docs.microsoft.com/en-us/dotnet/api/system.type) to represent the tag.
+Checks whether this [Entity](./frent/entity) has a specific tag, using a [Type](https://docs.microsoft.com/en-us/dotnet/api/system.type) to represent the tag.
 
 ```csharp
 bool Tagged(Type type)
@@ -399,20 +399,20 @@ The [Type](https://docs.microsoft.com/en-us/dotnet/api/system.type) representing
 #### Returns
 
 [Boolean](https://docs.microsoft.com/en-us/dotnet/api/system.boolean)<br>
-if the tag represented by `type` has this [Entity](frent/entity); otherwise, .
+if the tag represented by `type` has this [Entity](./frent/entity); otherwise, .
 
 #### Exceptions
 
 [InvalidOperationException](https://docs.microsoft.com/en-us/dotnet/api/system.invalidoperationexception)<br>
-Thrown if the [Entity](frent/entity) not alive.
+Thrown if the [Entity](./frent/entity) not alive.
 
 **Remarks:**
 
-Prefer the [Entity.Tagged(TagID)](frent/entity#taggedtagid) or [Entity.Tagged&lt;T&gt;()](frent/entity#taggedt) overloads. Use [Tag&lt;T&gt;.ID](frent/core/tag-1#id) to get a [TagID](frent/core/tagid) instance
+Prefer the [Entity.Tagged(TagID)](./frent/entity#taggedtagid) or [Entity.Tagged&lt;T&gt;()](./frent/entity#taggedt) overloads. Use [Tag&lt;T&gt;.ID](./frent/core/tag-1#id) to get a [TagID](./frent/core/tagid) instance
 
 ### **Tag&lt;T&gt;()**
 
-Adds a tag to this [Entity](frent/entity). Tags are like components but do not take up extra memory.
+Adds a tag to this [Entity](./frent/entity). Tags are like components but do not take up extra memory.
 
 ```csharp
 void Tag<T>()
@@ -426,11 +426,11 @@ The type to use as the tag.
 #### Exceptions
 
 [InvalidOperationException](https://docs.microsoft.com/en-us/dotnet/api/system.invalidoperationexception)<br>
-[Entity](frent/entity) is dead.
+[Entity](./frent/entity) is dead.
 
 ### **Tag(Type)**
 
-Adds a tag to this [Entity](frent/entity). Tags are like components but do not take up extra memory.
+Adds a tag to this [Entity](./frent/entity). Tags are like components but do not take up extra memory.
 
 ```csharp
 void Tag(Type type)
@@ -444,11 +444,11 @@ The type to use as a tag
 #### Exceptions
 
 [InvalidOperationException](https://docs.microsoft.com/en-us/dotnet/api/system.invalidoperationexception)<br>
-[Entity](frent/entity) is dead.
+[Entity](./frent/entity) is dead.
 
 ### **Tag(TagID)**
 
-Adds a tag to this [Entity](frent/entity). Tags are like components but do not take up extra memory.
+Adds a tag to this [Entity](./frent/entity). Tags are like components but do not take up extra memory.
 
 ```csharp
 void Tag(TagID tagID)
@@ -456,21 +456,21 @@ void Tag(TagID tagID)
 
 #### Parameters
 
-`tagID` [TagID](frent/core/tagid)<br>
+`tagID` [TagID](./frent/core/tagid)<br>
 The tagID to use as the tag
 
 #### Exceptions
 
 [InvalidOperationException](https://docs.microsoft.com/en-us/dotnet/api/system.invalidoperationexception)<br>
-[Entity](frent/entity) is dead.
+[Entity](./frent/entity) is dead.
 
 **Remarks:**
 
-Prefer the [Entity.Tagged(TagID)](frent/entity#taggedtagid) or [Entity.Tagged&lt;T&gt;()](frent/entity#taggedt) overloads. Use [Tag&lt;T&gt;.ID](frent/core/tag-1#id) to get a [TagID](frent/core/tagid) instance
+Prefer the [Entity.Tagged(TagID)](./frent/entity#taggedtagid) or [Entity.Tagged&lt;T&gt;()](./frent/entity#taggedt) overloads. Use [Tag&lt;T&gt;.ID](./frent/core/tag-1#id) to get a [TagID](./frent/core/tagid) instance
 
 ### **Detach&lt;T&gt;()**
 
-Removes a tag from this [Entity](frent/entity). Tags are like components but do not take up extra memory.
+Removes a tag from this [Entity](./frent/entity). Tags are like components but do not take up extra memory.
 
 ```csharp
 bool Detach<T>()
@@ -484,16 +484,16 @@ The type of tag to remove.
 #### Returns
 
 [Boolean](https://docs.microsoft.com/en-us/dotnet/api/system.boolean)<br>
-if the Tag was removed successfully,  when the [Entity](frent/entity) doesn't have the component
+if the Tag was removed successfully,  when the [Entity](./frent/entity) doesn't have the component
 
 #### Exceptions
 
 [InvalidOperationException](https://docs.microsoft.com/en-us/dotnet/api/system.invalidoperationexception)<br>
-[Entity](frent/entity) is dead.
+[Entity](./frent/entity) is dead.
 
 ### **Detach(Type)**
 
-Removes a tag from this [Entity](frent/entity). Tags are like components but do not take up extra memory.
+Removes a tag from this [Entity](./frent/entity). Tags are like components but do not take up extra memory.
 
 ```csharp
 bool Detach(Type type)
@@ -507,16 +507,16 @@ The type of tag to remove.
 #### Returns
 
 [Boolean](https://docs.microsoft.com/en-us/dotnet/api/system.boolean)<br>
-if the Tag was removed successfully,  when the [Entity](frent/entity) doesn't have the component
+if the Tag was removed successfully,  when the [Entity](./frent/entity) doesn't have the component
 
 #### Exceptions
 
 [InvalidOperationException](https://docs.microsoft.com/en-us/dotnet/api/system.invalidoperationexception)<br>
-[Entity](frent/entity) is dead.
+[Entity](./frent/entity) is dead.
 
 ### **Detach(TagID)**
 
-Removes a tag from this [Entity](frent/entity). Tags are like components but do not take up extra memory.
+Removes a tag from this [Entity](./frent/entity). Tags are like components but do not take up extra memory.
 
 ```csharp
 bool Detach(TagID tagID)
@@ -524,18 +524,18 @@ bool Detach(TagID tagID)
 
 #### Parameters
 
-`tagID` [TagID](frent/core/tagid)<br>
+`tagID` [TagID](./frent/core/tagid)<br>
 The type of tag to remove.
 
 #### Returns
 
 [Boolean](https://docs.microsoft.com/en-us/dotnet/api/system.boolean)<br>
-if the Tag was removed successfully,  when the [Entity](frent/entity) doesn't have the component
+if the Tag was removed successfully,  when the [Entity](./frent/entity) doesn't have the component
 
 #### Exceptions
 
 [InvalidOperationException](https://docs.microsoft.com/en-us/dotnet/api/system.invalidoperationexception)<br>
-[Entity](frent/entity) is dead.
+[Entity](./frent/entity) is dead.
 
 ### **Delete()**
 
@@ -548,11 +548,11 @@ void Delete()
 #### Exceptions
 
 [InvalidOperationException](https://docs.microsoft.com/en-us/dotnet/api/system.invalidoperationexception)<br>
-[Entity](frent/entity) is dead.
+[Entity](./frent/entity) is dead.
 
 ### **IsAlive()**
 
-Checks to see if this [Entity](frent/entity) is still alive
+Checks to see if this [Entity](./frent/entity) is still alive
 
 ```csharp
 bool IsAlive()
@@ -565,7 +565,7 @@ if this entity is still alive (not deleted), otherwise
 
 ### **Equals(Object)**
 
-Determines whether the specified object is equal to the current [Entity](frent/entity).
+Determines whether the specified object is equal to the current [Entity](./frent/entity).
 
 ```csharp
 bool Equals(object obj)
@@ -579,11 +579,11 @@ The object to compare with the current entity.
 #### Returns
 
 [Boolean](https://docs.microsoft.com/en-us/dotnet/api/system.boolean)<br>
-if the specified object is an [Entity](frent/entity) and is equal to the current entity; otherwise, .
+if the specified object is an [Entity](./frent/entity) and is equal to the current entity; otherwise, .
 
 ### **Equals(Entity)**
 
-Determines whether the specified [Entity](frent/entity) is equal to the current [Entity](frent/entity).
+Determines whether the specified [Entity](./frent/entity) is equal to the current [Entity](./frent/entity).
 
 ```csharp
 bool Equals(Entity other)
@@ -591,7 +591,7 @@ bool Equals(Entity other)
 
 #### Parameters
 
-`other` [Entity](frent/entity)<br>
+`other` [Entity](./frent/entity)<br>
 The entity to compare with the current entity.
 
 #### Returns
@@ -610,7 +610,7 @@ int GetHashCode()
 #### Returns
 
 [Int32](https://docs.microsoft.com/en-us/dotnet/api/system.int32)<br>
-A hash code for the current [Entity](frent/entity).
+A hash code for the current [Entity](./frent/entity).
 
 ---
 

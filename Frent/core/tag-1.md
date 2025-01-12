@@ -6,7 +6,7 @@
 
 Namespace: Frent.Core
 
-Holds the static [TagID](frent/core/tagid) instance for the type
+Holds the static [TagID](./frent/core/tagid) instance for the type
 
 ```csharp
 public class Tag<T>
@@ -17,7 +17,7 @@ public class Tag<T>
 `T`<br>
 The type of tag this class has info about
 
-Inheritance [Object](https://docs.microsoft.com/en-us/dotnet/api/system.object) → [Tag&lt;T&gt;](frent/core/tag-1)
+Inheritance [Object](https://docs.microsoft.com/en-us/dotnet/api/system.object) → [Tag&lt;T&gt;](./frent/core/tag-1)
 
 ## Fields
 

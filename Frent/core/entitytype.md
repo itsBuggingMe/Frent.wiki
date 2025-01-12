@@ -12,7 +12,7 @@ Represents an entity's type, or set of component and tag types that make it up
 public struct EntityType
 ```
 
-Inheritance [Object](https://docs.microsoft.com/en-us/dotnet/api/system.object) → [ValueType](https://docs.microsoft.com/en-us/dotnet/api/system.valuetype) → [EntityType](frent/core/entitytype)<br>
+Inheritance [Object](https://docs.microsoft.com/en-us/dotnet/api/system.object) → [ValueType](https://docs.microsoft.com/en-us/dotnet/api/system.valuetype) → [EntityType](./frent/core/entitytype)<br>
 Implements [IEquatable&lt;EntityType&gt;](https://docs.microsoft.com/en-us/dotnet/api/system.iequatable-1)
 
 ## Properties
@@ -45,7 +45,7 @@ ImmutableArray&lt;Type&gt;<br>
 
 ### **HasComponent(ComponentID)**
 
-Checks if this [EntityType](frent/core/entitytype) has a component represented by a [ComponentID](frent/core/componentid)
+Checks if this [EntityType](./frent/core/entitytype) has a component represented by a [ComponentID](./frent/core/componentid)
 
 ```csharp
 bool HasComponent(ComponentID componentID)
@@ -53,8 +53,8 @@ bool HasComponent(ComponentID componentID)
 
 #### Parameters
 
-`componentID` [ComponentID](frent/core/componentid)<br>
-The ID of the component type to check if this [EntityType](frent/core/entitytype) has
+`componentID` [ComponentID](./frent/core/componentid)<br>
+The ID of the component type to check if this [EntityType](./frent/core/entitytype) has
 
 #### Returns
 
@@ -63,7 +63,7 @@ if this Entity type has a component of the specified component ID,  otherwise
 
 ### **HasTag(TagID)**
 
-Checks if this [EntityType](frent/core/entitytype) has a tag represented by a [TagID](frent/core/tagid)
+Checks if this [EntityType](./frent/core/entitytype) has a tag represented by a [TagID](./frent/core/tagid)
 
 ```csharp
 bool HasTag(TagID tagID)
@@ -71,8 +71,8 @@ bool HasTag(TagID tagID)
 
 #### Parameters
 
-`tagID` [TagID](frent/core/tagid)<br>
-The ID of the tag type to check if this [EntityType](frent/core/entitytype) has
+`tagID` [TagID](./frent/core/tagid)<br>
+The ID of the tag type to check if this [EntityType](./frent/core/entitytype) has
 
 #### Returns
 
@@ -81,7 +81,7 @@ if this Entity type has a tag of the specified tag ID,  otherwise
 
 ### **Equals(EntityType)**
 
-Checks if this [EntityType](frent/core/entitytype) represents the same ID as `other`
+Checks if this [EntityType](./frent/core/entitytype) represents the same ID as `other`
 
 ```csharp
 bool Equals(EntityType other)
@@ -89,7 +89,7 @@ bool Equals(EntityType other)
 
 #### Parameters
 
-`other` [EntityType](frent/core/entitytype)<br>
+`other` [EntityType](./frent/core/entitytype)<br>
 The EntityType to compare against
 
 #### Returns
@@ -99,7 +99,7 @@ if they represent the same ID,  otherwise
 
 ### **Equals(Object)**
 
-Checks if this [EntityType](frent/core/entitytype) represents the same ID as `obj`
+Checks if this [EntityType](./frent/core/entitytype) represents the same ID as `obj`
 
 ```csharp
 bool Equals(object obj)
@@ -117,7 +117,7 @@ if they represent the same ID,  otherwise
 
 ### **GetHashCode()**
 
-Gets the hash code for this [EntityType](frent/core/entitytype)
+Gets the hash code for this [EntityType](./frent/core/entitytype)
 
 ```csharp
 int GetHashCode()
@@ -126,7 +126,7 @@ int GetHashCode()
 #### Returns
 
 [Int32](https://docs.microsoft.com/en-us/dotnet/api/system.int32)<br>
-An integer hash code representing this [EntityType](frent/core/entitytype)
+An integer hash code representing this [EntityType](./frent/core/entitytype)
 
 ---
 

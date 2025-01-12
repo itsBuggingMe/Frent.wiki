@@ -10,9 +10,9 @@ Namespace: Frent
 public class DefaultUniformProvider : IUniformProvider
 ```
 
-Inheritance [Object](https://docs.microsoft.com/en-us/dotnet/api/system.object) → [DefaultUniformProvider](frent/defaultuniformprovider)<br>
-Implements [IUniformProvider](frent/iuniformprovider)<br>
-Attributes [NullableContextAttribute](https://docs.microsoft.com/en-us/dotnet/api/system.runtime.compilerservices.nullablecontextattribute), [NullableAttribute](https://docs.microsoft.com/en-us/dotnet/api/system.runtime.compilerservices.nullableattribute)
+Inheritance [Object](https://docs.microsoft.com/en-us/dotnet/api/system.object) → [DefaultUniformProvider](./frent/defaultuniformprovider)<br>
+Implements [IUniformProvider](./frent/iuniformprovider)<br>
+Attributes [NullableContextAttribute](./system/runtime/compilerservices/nullablecontextattribute), [NullableAttribute](./system/runtime/compilerservices/nullableattribute)
 
 ## Constructors
 
@@ -40,7 +40,7 @@ public DefaultUniformProvider Add<T>(T obj)
 
 #### Returns
 
-[DefaultUniformProvider](frent/defaultuniformprovider)<br>
+[DefaultUniformProvider](./frent/defaultuniformprovider)<br>
 
 ### **Add(Type, Object)**
 
@@ -56,7 +56,7 @@ public DefaultUniformProvider Add(Type type, object object)
 
 #### Returns
 
-[DefaultUniformProvider](frent/defaultuniformprovider)<br>
+[DefaultUniformProvider](./frent/defaultuniformprovider)<br>
 
 ### **GetUniform&lt;T&gt;()**
 

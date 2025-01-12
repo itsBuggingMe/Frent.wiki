@@ -14,7 +14,7 @@ public interface IUniformUpdateComponent<TUniform> : IComponent
 
 `TUniform`<br>
 
-Implements [IComponent](frent/components/icomponent)
+Implements [IComponent](./frent/components/icomponent)
 
 ## Methods
 

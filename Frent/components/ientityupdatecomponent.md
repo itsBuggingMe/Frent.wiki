@@ -10,7 +10,7 @@ Namespace: Frent.Components
 public interface IEntityUpdateComponent : IComponent
 ```
 
-Implements [IComponent](frent/components/icomponent)
+Implements [IComponent](./frent/components/icomponent)
 
 ## Methods
 
@@ -22,7 +22,7 @@ void Update(Entity entity)
 
 #### Parameters
 
-`entity` [Entity](frent/entity)<br>
+`entity` [Entity](./frent/entity)<br>
 
 ---
 

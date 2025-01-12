@@ -32,8 +32,8 @@ public interface IUniformUpdateComponent<TUniform, TArg1, TArg2, TArg3, TArg4, T
 
 `TArg9`<br>
 
-Implements [IComponent](frent/components/icomponent)<br>
-Attributes [NullableContextAttribute](https://docs.microsoft.com/en-us/dotnet/api/system.runtime.compilerservices.nullablecontextattribute), [VariadicAttribute](frent/variadic/generator/variadicattribute), [VariadicAttribute](frent/variadic/generator/variadicattribute)
+Implements [IComponent](./frent/components/icomponent)<br>
+Attributes [NullableContextAttribute](./system/runtime/compilerservices/nullablecontextattribute), [VariadicAttribute](./frent/variadic/generator/variadicattribute), [VariadicAttribute](./frent/variadic/generator/variadicattribute)
 
 ## Methods
 

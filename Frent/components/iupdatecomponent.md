@@ -10,7 +10,7 @@ Namespace: Frent.Components
 public interface IUpdateComponent : IComponent
 ```
 
-Implements [IComponent](frent/components/icomponent)
+Implements [IComponent](./frent/components/icomponent)
 
 ## Methods
 

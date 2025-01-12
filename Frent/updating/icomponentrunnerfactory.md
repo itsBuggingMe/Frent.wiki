@@ -12,7 +12,7 @@ Defines an object for creating component runners
 public interface IComponentRunnerFactory
 ```
 
-Attributes [NullableContextAttribute](https://docs.microsoft.com/en-us/dotnet/api/system.runtime.compilerservices.nullablecontextattribute)
+Attributes [NullableContextAttribute](./system/runtime/compilerservices/nullablecontextattribute)
 
 **Remarks:**
 

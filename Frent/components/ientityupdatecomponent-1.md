@@ -14,8 +14,8 @@ public interface IEntityUpdateComponent<TArg> : IComponent
 
 `TArg`<br>
 
-Implements [IComponent](frent/components/icomponent)<br>
-Attributes [VariadicAttribute](frent/variadic/generator/variadicattribute), [VariadicAttribute](frent/variadic/generator/variadicattribute)
+Implements [IComponent](./frent/components/icomponent)<br>
+Attributes [VariadicAttribute](./frent/variadic/generator/variadicattribute), [VariadicAttribute](./frent/variadic/generator/variadicattribute)
 
 ## Methods
 
@@ -27,7 +27,7 @@ void Update(Entity entity, TArg& arg)
 
 #### Parameters
 
-`entity` [Entity](frent/entity)<br>
+`entity` [Entity](./frent/entity)<br>
 
 `arg` TArg&<br>
 

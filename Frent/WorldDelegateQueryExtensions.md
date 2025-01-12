@@ -10,8 +10,8 @@ Namespace: Frent
 public static class WorldDelegateQueryExtensions
 ```
 
-Inheritance [Object](https://docs.microsoft.com/en-us/dotnet/api/system.object) → [WorldDelegateQueryExtensions](frent/worlddelegatequeryextensions)<br>
-Attributes [NullableContextAttribute](https://docs.microsoft.com/en-us/dotnet/api/system.runtime.compilerservices.nullablecontextattribute), [NullableAttribute](https://docs.microsoft.com/en-us/dotnet/api/system.runtime.compilerservices.nullableattribute), [ExtensionAttribute](https://docs.microsoft.com/en-us/dotnet/api/system.runtime.compilerservices.extensionattribute), [VariadicAttribute](frent/variadic/generator/variadicattribute), [VariadicAttribute](frent/variadic/generator/variadicattribute), [VariadicAttribute](frent/variadic/generator/variadicattribute), [VariadicAttribute](frent/variadic/generator/variadicattribute), [VariadicAttribute](frent/variadic/generator/variadicattribute), [VariadicAttribute](frent/variadic/generator/variadicattribute), [VariadicAttribute](frent/variadic/generator/variadicattribute), [VariadicAttribute](frent/variadic/generator/variadicattribute), [VariadicAttribute](frent/variadic/generator/variadicattribute)
+Inheritance [Object](https://docs.microsoft.com/en-us/dotnet/api/system.object) → [WorldDelegateQueryExtensions](./frent/worlddelegatequeryextensions)<br>
+Attributes [NullableContextAttribute](./system/runtime/compilerservices/nullablecontextattribute), [NullableAttribute](./system/runtime/compilerservices/nullableattribute), [ExtensionAttribute](https://docs.microsoft.com/en-us/dotnet/api/system.runtime.compilerservices.extensionattribute), [VariadicAttribute](./frent/variadic/generator/variadicattribute), [VariadicAttribute](./frent/variadic/generator/variadicattribute), [VariadicAttribute](./frent/variadic/generator/variadicattribute), [VariadicAttribute](./frent/variadic/generator/variadicattribute), [VariadicAttribute](./frent/variadic/generator/variadicattribute), [VariadicAttribute](./frent/variadic/generator/variadicattribute), [VariadicAttribute](./frent/variadic/generator/variadicattribute), [VariadicAttribute](./frent/variadic/generator/variadicattribute), [VariadicAttribute](./frent/variadic/generator/variadicattribute)
 
 ## Methods
 
@@ -27,7 +27,7 @@ public static void Query<T>(World world, Query<T> onEach)
 
 #### Parameters
 
-`world` [World](frent/world)<br>
+`world` [World](./frent/world)<br>
 
 `onEach` Query&lt;T&gt;<br>
 
@@ -43,7 +43,7 @@ public static void Query<T>(World world, QueryEntity<T> onEach)
 
 #### Parameters
 
-`world` [World](frent/world)<br>
+`world` [World](./frent/world)<br>
 
 `onEach` QueryEntity&lt;T&gt;<br>
 
@@ -61,7 +61,7 @@ public static void QueryEntityUniform<TUniform, T>(World world, QueryEntityUnifo
 
 #### Parameters
 
-`world` [World](frent/world)<br>
+`world` [World](./frent/world)<br>
 
 `onEach` QueryEntityUniform&lt;TUniform, T&gt;<br>
 
@@ -79,7 +79,7 @@ public static void QueryUniform<TUniform, T>(World world, QueryUniform<TUniform,
 
 #### Parameters
 
-`world` [World](frent/world)<br>
+`world` [World](./frent/world)<br>
 
 `onEach` QueryUniform&lt;TUniform, T&gt;<br>
 
@@ -97,7 +97,7 @@ public static void Query<T1, T2>(World world, Query<T1, T2> onEach)
 
 #### Parameters
 
-`world` [World](frent/world)<br>
+`world` [World](./frent/world)<br>
 
 `onEach` Query&lt;T1, T2&gt;<br>
 
@@ -115,7 +115,7 @@ public static void Query<T1, T2>(World world, QueryEntity<T1, T2> onEach)
 
 #### Parameters
 
-`world` [World](frent/world)<br>
+`world` [World](./frent/world)<br>
 
 `onEach` QueryEntity&lt;T1, T2&gt;<br>
 
@@ -135,7 +135,7 @@ public static void QueryEntityUniform<TUniform, T1, T2>(World world, QueryEntity
 
 #### Parameters
 
-`world` [World](frent/world)<br>
+`world` [World](./frent/world)<br>
 
 `onEach` QueryEntityUniform&lt;TUniform, T1, T2&gt;<br>
 
@@ -155,7 +155,7 @@ public static void QueryUniform<TUniform, T1, T2>(World world, QueryUniform<TUni
 
 #### Parameters
 
-`world` [World](frent/world)<br>
+`world` [World](./frent/world)<br>
 
 `onEach` QueryUniform&lt;TUniform, T1, T2&gt;<br>
 
@@ -175,7 +175,7 @@ public static void Query<T1, T2, T3>(World world, Query<T1, T2, T3> onEach)
 
 #### Parameters
 
-`world` [World](frent/world)<br>
+`world` [World](./frent/world)<br>
 
 `onEach` Query&lt;T1, T2, T3&gt;<br>
 
@@ -195,7 +195,7 @@ public static void Query<T1, T2, T3>(World world, QueryEntity<T1, T2, T3> onEach
 
 #### Parameters
 
-`world` [World](frent/world)<br>
+`world` [World](./frent/world)<br>
 
 `onEach` QueryEntity&lt;T1, T2, T3&gt;<br>
 
@@ -217,7 +217,7 @@ public static void QueryEntityUniform<TUniform, T1, T2, T3>(World world, QueryEn
 
 #### Parameters
 
-`world` [World](frent/world)<br>
+`world` [World](./frent/world)<br>
 
 `onEach` QueryEntityUniform&lt;TUniform, T1, T2, T3&gt;<br>
 
@@ -239,7 +239,7 @@ public static void QueryUniform<TUniform, T1, T2, T3>(World world, QueryUniform<
 
 #### Parameters
 
-`world` [World](frent/world)<br>
+`world` [World](./frent/world)<br>
 
 `onEach` QueryUniform&lt;TUniform, T1, T2, T3&gt;<br>
 
@@ -261,7 +261,7 @@ public static void Query<T1, T2, T3, T4>(World world, Query<T1, T2, T3, T4> onEa
 
 #### Parameters
 
-`world` [World](frent/world)<br>
+`world` [World](./frent/world)<br>
 
 `onEach` Query&lt;T1, T2, T3, T4&gt;<br>
 
@@ -283,7 +283,7 @@ public static void Query<T1, T2, T3, T4>(World world, QueryEntity<T1, T2, T3, T4
 
 #### Parameters
 
-`world` [World](frent/world)<br>
+`world` [World](./frent/world)<br>
 
 `onEach` QueryEntity&lt;T1, T2, T3, T4&gt;<br>
 
@@ -307,7 +307,7 @@ public static void QueryEntityUniform<TUniform, T1, T2, T3, T4>(World world, Que
 
 #### Parameters
 
-`world` [World](frent/world)<br>
+`world` [World](./frent/world)<br>
 
 `onEach` QueryEntityUniform&lt;TUniform, T1, T2, T3, T4&gt;<br>
 
@@ -331,7 +331,7 @@ public static void QueryUniform<TUniform, T1, T2, T3, T4>(World world, QueryUnif
 
 #### Parameters
 
-`world` [World](frent/world)<br>
+`world` [World](./frent/world)<br>
 
 `onEach` QueryUniform&lt;TUniform, T1, T2, T3, T4&gt;<br>
 
@@ -355,7 +355,7 @@ public static void Query<T1, T2, T3, T4, T5>(World world, Query<T1, T2, T3, T4, 
 
 #### Parameters
 
-`world` [World](frent/world)<br>
+`world` [World](./frent/world)<br>
 
 `onEach` Query&lt;T1, T2, T3, T4, T5&gt;<br>
 
@@ -379,7 +379,7 @@ public static void Query<T1, T2, T3, T4, T5>(World world, QueryEntity<T1, T2, T3
 
 #### Parameters
 
-`world` [World](frent/world)<br>
+`world` [World](./frent/world)<br>
 
 `onEach` QueryEntity&lt;T1, T2, T3, T4, T5&gt;<br>
 
@@ -405,7 +405,7 @@ public static void QueryEntityUniform<TUniform, T1, T2, T3, T4, T5>(World world,
 
 #### Parameters
 
-`world` [World](frent/world)<br>
+`world` [World](./frent/world)<br>
 
 `onEach` QueryEntityUniform&lt;TUniform, T1, T2, T3, T4, T5&gt;<br>
 
@@ -431,7 +431,7 @@ public static void QueryUniform<TUniform, T1, T2, T3, T4, T5>(World world, Query
 
 #### Parameters
 
-`world` [World](frent/world)<br>
+`world` [World](./frent/world)<br>
 
 `onEach` QueryUniform&lt;TUniform, T1, T2, T3, T4, T5&gt;<br>
 
@@ -457,7 +457,7 @@ public static void Query<T1, T2, T3, T4, T5, T6>(World world, Query<T1, T2, T3, 
 
 #### Parameters
 
-`world` [World](frent/world)<br>
+`world` [World](./frent/world)<br>
 
 `onEach` Query&lt;T1, T2, T3, T4, T5, T6&gt;<br>
 
@@ -483,7 +483,7 @@ public static void Query<T1, T2, T3, T4, T5, T6>(World world, QueryEntity<T1, T2
 
 #### Parameters
 
-`world` [World](frent/world)<br>
+`world` [World](./frent/world)<br>
 
 `onEach` QueryEntity&lt;T1, T2, T3, T4, T5, T6&gt;<br>
 
@@ -511,7 +511,7 @@ public static void QueryEntityUniform<TUniform, T1, T2, T3, T4, T5, T6>(World wo
 
 #### Parameters
 
-`world` [World](frent/world)<br>
+`world` [World](./frent/world)<br>
 
 `onEach` QueryEntityUniform&lt;TUniform, T1, T2, T3, T4, T5, T6&gt;<br>
 
@@ -539,7 +539,7 @@ public static void QueryUniform<TUniform, T1, T2, T3, T4, T5, T6>(World world, Q
 
 #### Parameters
 
-`world` [World](frent/world)<br>
+`world` [World](./frent/world)<br>
 
 `onEach` QueryUniform&lt;TUniform, T1, T2, T3, T4, T5, T6&gt;<br>
 
@@ -567,7 +567,7 @@ public static void Query<T1, T2, T3, T4, T5, T6, T7>(World world, Query<T1, T2, 
 
 #### Parameters
 
-`world` [World](frent/world)<br>
+`world` [World](./frent/world)<br>
 
 `onEach` Query&lt;T1, T2, T3, T4, T5, T6, T7&gt;<br>
 
@@ -595,7 +595,7 @@ public static void Query<T1, T2, T3, T4, T5, T6, T7>(World world, QueryEntity<T1
 
 #### Parameters
 
-`world` [World](frent/world)<br>
+`world` [World](./frent/world)<br>
 
 `onEach` QueryEntity&lt;T1, T2, T3, T4, T5, T6, T7&gt;<br>
 
@@ -625,7 +625,7 @@ public static void QueryEntityUniform<TUniform, T1, T2, T3, T4, T5, T6, T7>(Worl
 
 #### Parameters
 
-`world` [World](frent/world)<br>
+`world` [World](./frent/world)<br>
 
 `onEach` QueryEntityUniform&lt;TUniform, T1, T2, T3, T4, T5, T6, T7&gt;<br>
 
@@ -655,7 +655,7 @@ public static void QueryUniform<TUniform, T1, T2, T3, T4, T5, T6, T7>(World worl
 
 #### Parameters
 
-`world` [World](frent/world)<br>
+`world` [World](./frent/world)<br>
 
 `onEach` QueryUniform&lt;TUniform, T1, T2, T3, T4, T5, T6, T7&gt;<br>
 
@@ -685,7 +685,7 @@ public static void Query<T1, T2, T3, T4, T5, T6, T7, T8>(World world, Query<T1, 
 
 #### Parameters
 
-`world` [World](frent/world)<br>
+`world` [World](./frent/world)<br>
 
 `onEach` Query&lt;T1, T2, T3, T4, T5, T6, T7, T8&gt;<br>
 
@@ -715,7 +715,7 @@ public static void Query<T1, T2, T3, T4, T5, T6, T7, T8>(World world, QueryEntit
 
 #### Parameters
 
-`world` [World](frent/world)<br>
+`world` [World](./frent/world)<br>
 
 `onEach` QueryEntity&lt;T1, T2, T3, T4, T5, T6, T7, T8&gt;<br>
 
@@ -747,7 +747,7 @@ public static void QueryEntityUniform<TUniform, T1, T2, T3, T4, T5, T6, T7, T8>(
 
 #### Parameters
 
-`world` [World](frent/world)<br>
+`world` [World](./frent/world)<br>
 
 `onEach` QueryEntityUniform&lt;TUniform, T1, T2, T3, T4, T5, T6, T7, T8&gt;<br>
 
@@ -779,7 +779,7 @@ public static void QueryUniform<TUniform, T1, T2, T3, T4, T5, T6, T7, T8>(World 
 
 #### Parameters
 
-`world` [World](frent/world)<br>
+`world` [World](./frent/world)<br>
 
 `onEach` QueryUniform&lt;TUniform, T1, T2, T3, T4, T5, T6, T7, T8&gt;<br>
 
@@ -811,7 +811,7 @@ public static void Query<T1, T2, T3, T4, T5, T6, T7, T8, T9>(World world, Query<
 
 #### Parameters
 
-`world` [World](frent/world)<br>
+`world` [World](./frent/world)<br>
 
 `onEach` Query&lt;T1, T2, T3, T4, T5, T6, T7, T8, T9&gt;<br>
 
@@ -843,7 +843,7 @@ public static void Query<T1, T2, T3, T4, T5, T6, T7, T8, T9>(World world, QueryE
 
 #### Parameters
 
-`world` [World](frent/world)<br>
+`world` [World](./frent/world)<br>
 
 `onEach` QueryEntity&lt;T1, T2, T3, T4, T5, T6, T7, T8, T9&gt;<br>
 
@@ -877,7 +877,7 @@ public static void QueryEntityUniform<TUniform, T1, T2, T3, T4, T5, T6, T7, T8, 
 
 #### Parameters
 
-`world` [World](frent/world)<br>
+`world` [World](./frent/world)<br>
 
 `onEach` QueryEntityUniform&lt;TUniform, T1, T2, T3, T4, T5, T6, T7, T8, T9&gt;<br>
 
@@ -911,7 +911,7 @@ public static void QueryUniform<TUniform, T1, T2, T3, T4, T5, T6, T7, T8, T9>(Wo
 
 #### Parameters
 
-`world` [World](frent/world)<br>
+`world` [World](./frent/world)<br>
 
 `onEach` QueryUniform&lt;TUniform, T1, T2, T3, T4, T5, T6, T7, T8, T9&gt;<br>
 
@@ -945,7 +945,7 @@ public static void Query<T1, T2, T3, T4, T5, T6, T7, T8, T9, T10>(World world, Q
 
 #### Parameters
 
-`world` [World](frent/world)<br>
+`world` [World](./frent/world)<br>
 
 `onEach` Query&lt;T1, T2, T3, T4, T5, T6, T7, T8, T9, T10&gt;<br>
 
@@ -979,7 +979,7 @@ public static void Query<T1, T2, T3, T4, T5, T6, T7, T8, T9, T10>(World world, Q
 
 #### Parameters
 
-`world` [World](frent/world)<br>
+`world` [World](./frent/world)<br>
 
 `onEach` QueryEntity&lt;T1, T2, T3, T4, T5, T6, T7, T8, T9, T10&gt;<br>
 
@@ -1015,7 +1015,7 @@ public static void QueryEntityUniform<TUniform, T1, T2, T3, T4, T5, T6, T7, T8, 
 
 #### Parameters
 
-`world` [World](frent/world)<br>
+`world` [World](./frent/world)<br>
 
 `onEach` QueryEntityUniform&lt;TUniform, T1, T2, T3, T4, T5, T6, T7, T8, T9, T10&gt;<br>
 
@@ -1051,7 +1051,7 @@ public static void QueryUniform<TUniform, T1, T2, T3, T4, T5, T6, T7, T8, T9, T1
 
 #### Parameters
 
-`world` [World](frent/world)<br>
+`world` [World](./frent/world)<br>
 
 `onEach` QueryUniform&lt;TUniform, T1, T2, T3, T4, T5, T6, T7, T8, T9, T10&gt;<br>
 
@@ -1087,7 +1087,7 @@ public static void Query<T1, T2, T3, T4, T5, T6, T7, T8, T9, T10, T11>(World wor
 
 #### Parameters
 
-`world` [World](frent/world)<br>
+`world` [World](./frent/world)<br>
 
 `onEach` Query&lt;T1, T2, T3, T4, T5, T6, T7, T8, T9, T10, T11&gt;<br>
 
@@ -1123,7 +1123,7 @@ public static void Query<T1, T2, T3, T4, T5, T6, T7, T8, T9, T10, T11>(World wor
 
 #### Parameters
 
-`world` [World](frent/world)<br>
+`world` [World](./frent/world)<br>
 
 `onEach` QueryEntity&lt;T1, T2, T3, T4, T5, T6, T7, T8, T9, T10, T11&gt;<br>
 
@@ -1161,7 +1161,7 @@ public static void QueryEntityUniform<TUniform, T1, T2, T3, T4, T5, T6, T7, T8, 
 
 #### Parameters
 
-`world` [World](frent/world)<br>
+`world` [World](./frent/world)<br>
 
 `onEach` QueryEntityUniform&lt;TUniform, T1, T2, T3, T4, T5, T6, T7, T8, T9, T10, T11&gt;<br>
 
@@ -1199,7 +1199,7 @@ public static void QueryUniform<TUniform, T1, T2, T3, T4, T5, T6, T7, T8, T9, T1
 
 #### Parameters
 
-`world` [World](frent/world)<br>
+`world` [World](./frent/world)<br>
 
 `onEach` QueryUniform&lt;TUniform, T1, T2, T3, T4, T5, T6, T7, T8, T9, T10, T11&gt;<br>
 
@@ -1237,7 +1237,7 @@ public static void Query<T1, T2, T3, T4, T5, T6, T7, T8, T9, T10, T11, T12>(Worl
 
 #### Parameters
 
-`world` [World](frent/world)<br>
+`world` [World](./frent/world)<br>
 
 `onEach` Query&lt;T1, T2, T3, T4, T5, T6, T7, T8, T9, T10, T11, T12&gt;<br>
 
@@ -1275,7 +1275,7 @@ public static void Query<T1, T2, T3, T4, T5, T6, T7, T8, T9, T10, T11, T12>(Worl
 
 #### Parameters
 
-`world` [World](frent/world)<br>
+`world` [World](./frent/world)<br>
 
 `onEach` QueryEntity&lt;T1, T2, T3, T4, T5, T6, T7, T8, T9, T10, T11, T12&gt;<br>
 
@@ -1315,7 +1315,7 @@ public static void QueryEntityUniform<TUniform, T1, T2, T3, T4, T5, T6, T7, T8, 
 
 #### Parameters
 
-`world` [World](frent/world)<br>
+`world` [World](./frent/world)<br>
 
 `onEach` QueryEntityUniform&lt;TUniform, T1, T2, T3, T4, T5, T6, T7, T8, T9, T10, T11, T12&gt;<br>
 
@@ -1355,7 +1355,7 @@ public static void QueryUniform<TUniform, T1, T2, T3, T4, T5, T6, T7, T8, T9, T1
 
 #### Parameters
 
-`world` [World](frent/world)<br>
+`world` [World](./frent/world)<br>
 
 `onEach` QueryUniform&lt;TUniform, T1, T2, T3, T4, T5, T6, T7, T8, T9, T10, T11, T12&gt;<br>
 
@@ -1395,7 +1395,7 @@ public static void Query<T1, T2, T3, T4, T5, T6, T7, T8, T9, T10, T11, T12, T13>
 
 #### Parameters
 
-`world` [World](frent/world)<br>
+`world` [World](./frent/world)<br>
 
 `onEach` Query&lt;T1, T2, T3, T4, T5, T6, T7, T8, T9, T10, T11, T12, T13&gt;<br>
 
@@ -1435,7 +1435,7 @@ public static void Query<T1, T2, T3, T4, T5, T6, T7, T8, T9, T10, T11, T12, T13>
 
 #### Parameters
 
-`world` [World](frent/world)<br>
+`world` [World](./frent/world)<br>
 
 `onEach` QueryEntity&lt;T1, T2, T3, T4, T5, T6, T7, T8, T9, T10, T11, T12, T13&gt;<br>
 
@@ -1477,7 +1477,7 @@ public static void QueryEntityUniform<TUniform, T1, T2, T3, T4, T5, T6, T7, T8, 
 
 #### Parameters
 
-`world` [World](frent/world)<br>
+`world` [World](./frent/world)<br>
 
 `onEach` QueryEntityUniform&lt;TUniform, T1, T2, T3, T4, T5, T6, T7, T8, T9, T10, T11, T12, T13&gt;<br>
 
@@ -1519,7 +1519,7 @@ public static void QueryUniform<TUniform, T1, T2, T3, T4, T5, T6, T7, T8, T9, T1
 
 #### Parameters
 
-`world` [World](frent/world)<br>
+`world` [World](./frent/world)<br>
 
 `onEach` QueryUniform&lt;TUniform, T1, T2, T3, T4, T5, T6, T7, T8, T9, T10, T11, T12, T13&gt;<br>
 
@@ -1561,7 +1561,7 @@ public static void Query<T1, T2, T3, T4, T5, T6, T7, T8, T9, T10, T11, T12, T13,
 
 #### Parameters
 
-`world` [World](frent/world)<br>
+`world` [World](./frent/world)<br>
 
 `onEach` Query&lt;T1, T2, T3, T4, T5, T6, T7, T8, T9, T10, T11, T12, T13, T14&gt;<br>
 
@@ -1603,7 +1603,7 @@ public static void Query<T1, T2, T3, T4, T5, T6, T7, T8, T9, T10, T11, T12, T13,
 
 #### Parameters
 
-`world` [World](frent/world)<br>
+`world` [World](./frent/world)<br>
 
 `onEach` QueryEntity&lt;T1, T2, T3, T4, T5, T6, T7, T8, T9, T10, T11, T12, T13, T14&gt;<br>
 
@@ -1647,7 +1647,7 @@ public static void QueryEntityUniform<TUniform, T1, T2, T3, T4, T5, T6, T7, T8, 
 
 #### Parameters
 
-`world` [World](frent/world)<br>
+`world` [World](./frent/world)<br>
 
 `onEach` QueryEntityUniform&lt;TUniform, T1, T2, T3, T4, T5, T6, T7, T8, T9, T10, T11, T12, T13, T14&gt;<br>
 
@@ -1691,7 +1691,7 @@ public static void QueryUniform<TUniform, T1, T2, T3, T4, T5, T6, T7, T8, T9, T1
 
 #### Parameters
 
-`world` [World](frent/world)<br>
+`world` [World](./frent/world)<br>
 
 `onEach` QueryUniform&lt;TUniform, T1, T2, T3, T4, T5, T6, T7, T8, T9, T10, T11, T12, T13, T14&gt;<br>
 
@@ -1735,7 +1735,7 @@ public static void Query<T1, T2, T3, T4, T5, T6, T7, T8, T9, T10, T11, T12, T13,
 
 #### Parameters
 
-`world` [World](frent/world)<br>
+`world` [World](./frent/world)<br>
 
 `onEach` Query&lt;T1, T2, T3, T4, T5, T6, T7, T8, T9, T10, T11, T12, T13, T14, T15&gt;<br>
 
@@ -1779,7 +1779,7 @@ public static void Query<T1, T2, T3, T4, T5, T6, T7, T8, T9, T10, T11, T12, T13,
 
 #### Parameters
 
-`world` [World](frent/world)<br>
+`world` [World](./frent/world)<br>
 
 `onEach` QueryEntity&lt;T1, T2, T3, T4, T5, T6, T7, T8, T9, T10, T11, T12, T13, T14, T15&gt;<br>
 
@@ -1825,7 +1825,7 @@ public static void QueryEntityUniform<TUniform, T1, T2, T3, T4, T5, T6, T7, T8, 
 
 #### Parameters
 
-`world` [World](frent/world)<br>
+`world` [World](./frent/world)<br>
 
 `onEach` QueryEntityUniform&lt;TUniform, T1, T2, T3, T4, T5, T6, T7, T8, T9, T10, T11, T12, T13, T14, T15&gt;<br>
 
@@ -1871,7 +1871,7 @@ public static void QueryUniform<TUniform, T1, T2, T3, T4, T5, T6, T7, T8, T9, T1
 
 #### Parameters
 
-`world` [World](frent/world)<br>
+`world` [World](./frent/world)<br>
 
 `onEach` QueryUniform&lt;TUniform, T1, T2, T3, T4, T5, T6, T7, T8, T9, T10, T11, T12, T13, T14, T15&gt;<br>
 
@@ -1917,7 +1917,7 @@ public static void Query<T1, T2, T3, T4, T5, T6, T7, T8, T9, T10, T11, T12, T13,
 
 #### Parameters
 
-`world` [World](frent/world)<br>
+`world` [World](./frent/world)<br>
 
 `onEach` Query&lt;T1, T2, T3, T4, T5, T6, T7, T8, T9, T10, T11, T12, T13, T14, T15, T16&gt;<br>
 
@@ -1963,7 +1963,7 @@ public static void Query<T1, T2, T3, T4, T5, T6, T7, T8, T9, T10, T11, T12, T13,
 
 #### Parameters
 
-`world` [World](frent/world)<br>
+`world` [World](./frent/world)<br>
 
 `onEach` QueryEntity&lt;T1, T2, T3, T4, T5, T6, T7, T8, T9, T10, T11, T12, T13, T14, T15, T16&gt;<br>
 
@@ -2011,7 +2011,7 @@ public static void QueryEntityUniform<TUniform, T1, T2, T3, T4, T5, T6, T7, T8, 
 
 #### Parameters
 
-`world` [World](frent/world)<br>
+`world` [World](./frent/world)<br>
 
 `onEach` QueryEntityUniform&lt;TUniform, T1, T2, T3, T4, T5, T6, T7, T8, T9, T10, T11, T12, T13, T14, T15, T16&gt;<br>
 
@@ -2059,7 +2059,7 @@ public static void QueryUniform<TUniform, T1, T2, T3, T4, T5, T6, T7, T8, T9, T1
 
 #### Parameters
 
-`world` [World](frent/world)<br>
+`world` [World](./frent/world)<br>
 
 `onEach` QueryUniform&lt;TUniform, T1, T2, T3, T4, T5, T6, T7, T8, T9, T10, T11, T12, T13, T14, T15, T16&gt;<br>
 

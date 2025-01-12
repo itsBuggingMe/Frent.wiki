@@ -16,7 +16,7 @@ public interface IQueryEntityUniform<TUniform, TArg>
 
 `TArg`<br>
 
-Attributes [NullableContextAttribute](https://docs.microsoft.com/en-us/dotnet/api/system.runtime.compilerservices.nullablecontextattribute), [VariadicAttribute](frent/variadic/generator/variadicattribute), [VariadicAttribute](frent/variadic/generator/variadicattribute)
+Attributes [NullableContextAttribute](./system/runtime/compilerservices/nullablecontextattribute), [VariadicAttribute](./frent/variadic/generator/variadicattribute), [VariadicAttribute](./frent/variadic/generator/variadicattribute)
 
 ## Methods
 
@@ -28,7 +28,7 @@ void Run(Entity entity, TUniform& uniform, TArg& arg)
 
 #### Parameters
 
-`entity` [Entity](frent/entity)<br>
+`entity` [Entity](./frent/entity)<br>
 
 `uniform` TUniform&<br>
 

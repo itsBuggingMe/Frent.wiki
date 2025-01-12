@@ -6,14 +6,14 @@
 
 Namespace: Frent
 
-Defines a uniform provider, which is used by [World](frent/world) to supply uniforms to components and queries
- e.g., [IUniformUpdateComponent&lt;TUniform&gt;](frent/components/iuniformupdatecomponent-1)
+Defines a uniform provider, which is used by [World](./frent/world) to supply uniforms to components and queries
+ e.g., [IUniformUpdateComponent&lt;TUniform&gt;](./frent/components/iuniformupdatecomponent-1)
 
 ```csharp
 public interface IUniformProvider
 ```
 
-Attributes [NullableContextAttribute](https://docs.microsoft.com/en-us/dotnet/api/system.runtime.compilerservices.nullablecontextattribute)
+Attributes [NullableContextAttribute](./system/runtime/compilerservices/nullablecontextattribute)
 
 ## Methods
 

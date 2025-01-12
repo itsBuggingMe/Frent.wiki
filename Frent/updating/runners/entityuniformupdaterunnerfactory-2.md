@@ -16,8 +16,8 @@ public class EntityUniformUpdateRunnerFactory<TComp, TUniform> : Frent.Updating.
 
 `TUniform`<br>
 
-Inheritance [Object](https://docs.microsoft.com/en-us/dotnet/api/system.object) → [EntityUniformUpdateRunnerFactory&lt;TComp, TUniform&gt;](frent/updating/runners/entityuniformupdaterunnerfactory-2)<br>
-Implements [IComponentRunnerFactory](frent/updating/icomponentrunnerfactory), IComponentRunnerFactory&lt;TComp&gt;
+Inheritance [Object](https://docs.microsoft.com/en-us/dotnet/api/system.object) → [EntityUniformUpdateRunnerFactory&lt;TComp, TUniform&gt;](./frent/updating/runners/entityuniformupdaterunnerfactory-2)<br>
+Implements [IComponentRunnerFactory](./frent/updating/icomponentrunnerfactory), IComponentRunnerFactory&lt;TComp&gt;
 
 ## Constructors
 

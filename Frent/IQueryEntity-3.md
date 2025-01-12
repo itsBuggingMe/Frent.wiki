@@ -18,7 +18,7 @@ public interface IQueryEntity<TArg1, TArg2, TArg3>
 
 `TArg3`<br>
 
-Attributes [NullableContextAttribute](https://docs.microsoft.com/en-us/dotnet/api/system.runtime.compilerservices.nullablecontextattribute), [VariadicAttribute](frent/variadic/generator/variadicattribute), [VariadicAttribute](frent/variadic/generator/variadicattribute)
+Attributes [NullableContextAttribute](./system/runtime/compilerservices/nullablecontextattribute), [VariadicAttribute](./frent/variadic/generator/variadicattribute), [VariadicAttribute](./frent/variadic/generator/variadicattribute)
 
 ## Methods
 
@@ -30,7 +30,7 @@ void Run(Entity entity, TArg1& arg1, TArg2& arg2, TArg3& arg3)
 
 #### Parameters
 
-`entity` [Entity](frent/entity)<br>
+`entity` [Entity](./frent/entity)<br>
 
 `arg1` TArg1&<br>
 

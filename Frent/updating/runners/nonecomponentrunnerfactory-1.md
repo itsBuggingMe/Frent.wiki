@@ -14,8 +14,8 @@ public class NoneComponentRunnerFactory<T> : Frent.Updating.IComponentRunnerFact
 
 `T`<br>
 
-Inheritance [Object](https://docs.microsoft.com/en-us/dotnet/api/system.object) → [NoneComponentRunnerFactory&lt;T&gt;](frent/updating/runners/nonecomponentrunnerfactory-1)<br>
-Implements [IComponentRunnerFactory](frent/updating/icomponentrunnerfactory), IComponentRunnerFactory&lt;T&gt;
+Inheritance [Object](https://docs.microsoft.com/en-us/dotnet/api/system.object) → [NoneComponentRunnerFactory&lt;T&gt;](./frent/updating/runners/nonecomponentrunnerfactory-1)<br>
+Implements [IComponentRunnerFactory](./frent/updating/icomponentrunnerfactory), IComponentRunnerFactory&lt;T&gt;
 
 ## Constructors
 

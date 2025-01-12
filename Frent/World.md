@@ -12,9 +12,9 @@ Represents a collection of entities that can be updated and queried
 public class World : System.IDisposable
 ```
 
-Inheritance [Object](https://docs.microsoft.com/en-us/dotnet/api/system.object) → [World](frent/world)<br>
+Inheritance [Object](https://docs.microsoft.com/en-us/dotnet/api/system.object) → [World](./frent/world)<br>
 Implements [IDisposable](https://docs.microsoft.com/en-us/dotnet/api/system.idisposable)<br>
-Attributes [NullableContextAttribute](https://docs.microsoft.com/en-us/dotnet/api/system.runtime.compilerservices.nullablecontextattribute), [NullableAttribute](https://docs.microsoft.com/en-us/dotnet/api/system.runtime.compilerservices.nullableattribute), [VariadicAttribute](frent/variadic/generator/variadicattribute), [VariadicAttribute](frent/variadic/generator/variadicattribute), [VariadicAttribute](frent/variadic/generator/variadicattribute), [VariadicAttribute](frent/variadic/generator/variadicattribute)
+Attributes [NullableContextAttribute](./system/runtime/compilerservices/nullablecontextattribute), [NullableAttribute](./system/runtime/compilerservices/nullableattribute), [VariadicAttribute](./frent/variadic/generator/variadicattribute), [VariadicAttribute](./frent/variadic/generator/variadicattribute), [VariadicAttribute](./frent/variadic/generator/variadicattribute), [VariadicAttribute](./frent/variadic/generator/variadicattribute)
 
 ## Properties
 
@@ -28,7 +28,7 @@ public IUniformProvider UniformProvider { get; set; }
 
 #### Property Value
 
-[IUniformProvider](frent/iuniformprovider)<br>
+[IUniformProvider](./frent/iuniformprovider)<br>
 
 ### **EntityCount**
 
@@ -52,7 +52,7 @@ public Config CurrentConfig { get; set; }
 
 #### Property Value
 
-[Config](frent/config)<br>
+[Config](./frent/config)<br>
 
 ## Constructors
 
@@ -66,17 +66,17 @@ public World(IUniformProvider uniformProvider, Config config)
 
 #### Parameters
 
-`uniformProvider` [IUniformProvider](frent/iuniformprovider)<br>
+`uniformProvider` [IUniformProvider](./frent/iuniformprovider)<br>
 The initial uniform provider to be used
 
-`config` [Config](frent/config)<br>
-The inital config to use. If not provided [Config.Singlethreaded](frent/config#singlethreaded) is used.
+`config` [Config](./frent/config)<br>
+The inital config to use. If not provided [Config.Singlethreaded](./frent/config#singlethreaded) is used.
 
 ## Methods
 
 ### **Create&lt;T&gt;(T)**
 
-Creates an [Entity](frent/entity) with the given component
+Creates an [Entity](./frent/entity) with the given component
 
 ```csharp
 public Entity Create<T>(T comp)
@@ -93,8 +93,8 @@ The type of the component
 
 #### Returns
 
-[Entity](frent/entity)<br>
-An [Entity](frent/entity) that can be used to acsess the component data
+[Entity](./frent/entity)<br>
+An [Entity](./frent/entity) that can be used to acsess the component data
 
 ### **EnsureCapacity&lt;T&gt;(Int32)**
 
@@ -116,7 +116,7 @@ The number of entity slots to allocate for
 
 ### **Update()**
 
-Updates all component instances in the world that implement a component interface, e.g., [IUpdateComponent](frent/components/iupdatecomponent)
+Updates all component instances in the world that implement a component interface, e.g., [IUpdateComponent](./frent/components/iupdatecomponent)
 
 ```csharp
 public void Update()
@@ -124,7 +124,7 @@ public void Update()
 
 ### **Dispose()**
 
-Disposes of the [World](frent/world)
+Disposes of the [World](./frent/world)
 
 ```csharp
 public void Dispose()
@@ -132,7 +132,7 @@ public void Dispose()
 
 ### **CreateFromObjects(ReadOnlySpan&lt;Object&gt;)**
 
-Creates an [Entity](frent/entity)
+Creates an [Entity](./frent/entity)
 
 ```csharp
 public Entity CreateFromObjects(ReadOnlySpan<object> components)
@@ -145,7 +145,7 @@ The components to use
 
 #### Returns
 
-[Entity](frent/entity)<br>
+[Entity](./frent/entity)<br>
 The created entity
 
 #### Exceptions
@@ -188,17 +188,17 @@ public Query CustomQuery(Rule[] rules)
 
 #### Parameters
 
-`rules` [Rule[]](frent/systems/rule)<br>
+`rules` [Rule[]](./frent/systems/rule)<br>
 The rules governing which entities are queried
 
 #### Returns
 
-[Query](frent/systems/query)<br>
+[Query](./frent/systems/query)<br>
 A query object representing all the entities that satisfy all the rules
 
 ### **Create&lt;T1, T2&gt;(T1, T2)**
 
-Creates an [Entity](frent/entity) with the given component
+Creates an [Entity](./frent/entity) with the given component
 
 ```csharp
 public Entity Create<T1, T2>(T1 comp1, T2 comp2)
@@ -218,8 +218,8 @@ public Entity Create<T1, T2>(T1 comp1, T2 comp2)
 
 #### Returns
 
-[Entity](frent/entity)<br>
-An [Entity](frent/entity) that can be used to acsess the component data
+[Entity](./frent/entity)<br>
+An [Entity](./frent/entity) that can be used to acsess the component data
 
 ### **EnsureCapacity&lt;T1, T2&gt;(Int32)**
 
@@ -242,7 +242,7 @@ The number of entity slots to allocate for
 
 ### **Create&lt;T1, T2, T3&gt;(T1, T2, T3)**
 
-Creates an [Entity](frent/entity) with the given component
+Creates an [Entity](./frent/entity) with the given component
 
 ```csharp
 public Entity Create<T1, T2, T3>(T1 comp1, T2 comp2, T3 comp3)
@@ -266,8 +266,8 @@ public Entity Create<T1, T2, T3>(T1 comp1, T2 comp2, T3 comp3)
 
 #### Returns
 
-[Entity](frent/entity)<br>
-An [Entity](frent/entity) that can be used to acsess the component data
+[Entity](./frent/entity)<br>
+An [Entity](./frent/entity) that can be used to acsess the component data
 
 ### **EnsureCapacity&lt;T1, T2, T3&gt;(Int32)**
 
@@ -292,7 +292,7 @@ The number of entity slots to allocate for
 
 ### **Create&lt;T1, T2, T3, T4&gt;(T1, T2, T3, T4)**
 
-Creates an [Entity](frent/entity) with the given component
+Creates an [Entity](./frent/entity) with the given component
 
 ```csharp
 public Entity Create<T1, T2, T3, T4>(T1 comp1, T2 comp2, T3 comp3, T4 comp4)
@@ -320,8 +320,8 @@ public Entity Create<T1, T2, T3, T4>(T1 comp1, T2 comp2, T3 comp3, T4 comp4)
 
 #### Returns
 
-[Entity](frent/entity)<br>
-An [Entity](frent/entity) that can be used to acsess the component data
+[Entity](./frent/entity)<br>
+An [Entity](./frent/entity) that can be used to acsess the component data
 
 ### **EnsureCapacity&lt;T1, T2, T3, T4&gt;(Int32)**
 
@@ -348,7 +348,7 @@ The number of entity slots to allocate for
 
 ### **Create&lt;T1, T2, T3, T4, T5&gt;(T1, T2, T3, T4, T5)**
 
-Creates an [Entity](frent/entity) with the given component
+Creates an [Entity](./frent/entity) with the given component
 
 ```csharp
 public Entity Create<T1, T2, T3, T4, T5>(T1 comp1, T2 comp2, T3 comp3, T4 comp4, T5 comp5)
@@ -380,8 +380,8 @@ public Entity Create<T1, T2, T3, T4, T5>(T1 comp1, T2 comp2, T3 comp3, T4 comp4,
 
 #### Returns
 
-[Entity](frent/entity)<br>
-An [Entity](frent/entity) that can be used to acsess the component data
+[Entity](./frent/entity)<br>
+An [Entity](./frent/entity) that can be used to acsess the component data
 
 ### **EnsureCapacity&lt;T1, T2, T3, T4, T5&gt;(Int32)**
 
@@ -410,7 +410,7 @@ The number of entity slots to allocate for
 
 ### **Create&lt;T1, T2, T3, T4, T5, T6&gt;(T1, T2, T3, T4, T5, T6)**
 
-Creates an [Entity](frent/entity) with the given component
+Creates an [Entity](./frent/entity) with the given component
 
 ```csharp
 public Entity Create<T1, T2, T3, T4, T5, T6>(T1 comp1, T2 comp2, T3 comp3, T4 comp4, T5 comp5, T6 comp6)
@@ -446,8 +446,8 @@ public Entity Create<T1, T2, T3, T4, T5, T6>(T1 comp1, T2 comp2, T3 comp3, T4 co
 
 #### Returns
 
-[Entity](frent/entity)<br>
-An [Entity](frent/entity) that can be used to acsess the component data
+[Entity](./frent/entity)<br>
+An [Entity](./frent/entity) that can be used to acsess the component data
 
 ### **EnsureCapacity&lt;T1, T2, T3, T4, T5, T6&gt;(Int32)**
 
@@ -478,7 +478,7 @@ The number of entity slots to allocate for
 
 ### **Create&lt;T1, T2, T3, T4, T5, T6, T7&gt;(T1, T2, T3, T4, T5, T6, T7)**
 
-Creates an [Entity](frent/entity) with the given component
+Creates an [Entity](./frent/entity) with the given component
 
 ```csharp
 public Entity Create<T1, T2, T3, T4, T5, T6, T7>(T1 comp1, T2 comp2, T3 comp3, T4 comp4, T5 comp5, T6 comp6, T7 comp7)
@@ -518,8 +518,8 @@ public Entity Create<T1, T2, T3, T4, T5, T6, T7>(T1 comp1, T2 comp2, T3 comp3, T
 
 #### Returns
 
-[Entity](frent/entity)<br>
-An [Entity](frent/entity) that can be used to acsess the component data
+[Entity](./frent/entity)<br>
+An [Entity](./frent/entity) that can be used to acsess the component data
 
 ### **EnsureCapacity&lt;T1, T2, T3, T4, T5, T6, T7&gt;(Int32)**
 
@@ -552,7 +552,7 @@ The number of entity slots to allocate for
 
 ### **Create&lt;T1, T2, T3, T4, T5, T6, T7, T8&gt;(T1, T2, T3, T4, T5, T6, T7, T8)**
 
-Creates an [Entity](frent/entity) with the given component
+Creates an [Entity](./frent/entity) with the given component
 
 ```csharp
 public Entity Create<T1, T2, T3, T4, T5, T6, T7, T8>(T1 comp1, T2 comp2, T3 comp3, T4 comp4, T5 comp5, T6 comp6, T7 comp7, T8 comp8)
@@ -596,8 +596,8 @@ public Entity Create<T1, T2, T3, T4, T5, T6, T7, T8>(T1 comp1, T2 comp2, T3 comp
 
 #### Returns
 
-[Entity](frent/entity)<br>
-An [Entity](frent/entity) that can be used to acsess the component data
+[Entity](./frent/entity)<br>
+An [Entity](./frent/entity) that can be used to acsess the component data
 
 ### **EnsureCapacity&lt;T1, T2, T3, T4, T5, T6, T7, T8&gt;(Int32)**
 
@@ -632,7 +632,7 @@ The number of entity slots to allocate for
 
 ### **Create&lt;T1, T2, T3, T4, T5, T6, T7, T8, T9&gt;(T1, T2, T3, T4, T5, T6, T7, T8, T9)**
 
-Creates an [Entity](frent/entity) with the given component
+Creates an [Entity](./frent/entity) with the given component
 
 ```csharp
 public Entity Create<T1, T2, T3, T4, T5, T6, T7, T8, T9>(T1 comp1, T2 comp2, T3 comp3, T4 comp4, T5 comp5, T6 comp6, T7 comp7, T8 comp8, T9 comp9)
@@ -680,8 +680,8 @@ public Entity Create<T1, T2, T3, T4, T5, T6, T7, T8, T9>(T1 comp1, T2 comp2, T3 
 
 #### Returns
 
-[Entity](frent/entity)<br>
-An [Entity](frent/entity) that can be used to acsess the component data
+[Entity](./frent/entity)<br>
+An [Entity](./frent/entity) that can be used to acsess the component data
 
 ### **EnsureCapacity&lt;T1, T2, T3, T4, T5, T6, T7, T8, T9&gt;(Int32)**
 
@@ -718,7 +718,7 @@ The number of entity slots to allocate for
 
 ### **Create&lt;T1, T2, T3, T4, T5, T6, T7, T8, T9, T10&gt;(T1, T2, T3, T4, T5, T6, T7, T8, T9, T10)**
 
-Creates an [Entity](frent/entity) with the given component
+Creates an [Entity](./frent/entity) with the given component
 
 ```csharp
 public Entity Create<T1, T2, T3, T4, T5, T6, T7, T8, T9, T10>(T1 comp1, T2 comp2, T3 comp3, T4 comp4, T5 comp5, T6 comp6, T7 comp7, T8 comp8, T9 comp9, T10 comp10)
@@ -770,8 +770,8 @@ public Entity Create<T1, T2, T3, T4, T5, T6, T7, T8, T9, T10>(T1 comp1, T2 comp2
 
 #### Returns
 
-[Entity](frent/entity)<br>
-An [Entity](frent/entity) that can be used to acsess the component data
+[Entity](./frent/entity)<br>
+An [Entity](./frent/entity) that can be used to acsess the component data
 
 ### **EnsureCapacity&lt;T1, T2, T3, T4, T5, T6, T7, T8, T9, T10&gt;(Int32)**
 
@@ -810,7 +810,7 @@ The number of entity slots to allocate for
 
 ### **Create&lt;T1, T2, T3, T4, T5, T6, T7, T8, T9, T10, T11&gt;(T1, T2, T3, T4, T5, T6, T7, T8, T9, T10, T11)**
 
-Creates an [Entity](frent/entity) with the given component
+Creates an [Entity](./frent/entity) with the given component
 
 ```csharp
 public Entity Create<T1, T2, T3, T4, T5, T6, T7, T8, T9, T10, T11>(T1 comp1, T2 comp2, T3 comp3, T4 comp4, T5 comp5, T6 comp6, T7 comp7, T8 comp8, T9 comp9, T10 comp10, T11 comp11)
@@ -866,8 +866,8 @@ public Entity Create<T1, T2, T3, T4, T5, T6, T7, T8, T9, T10, T11>(T1 comp1, T2 
 
 #### Returns
 
-[Entity](frent/entity)<br>
-An [Entity](frent/entity) that can be used to acsess the component data
+[Entity](./frent/entity)<br>
+An [Entity](./frent/entity) that can be used to acsess the component data
 
 ### **EnsureCapacity&lt;T1, T2, T3, T4, T5, T6, T7, T8, T9, T10, T11&gt;(Int32)**
 
@@ -908,7 +908,7 @@ The number of entity slots to allocate for
 
 ### **Create&lt;T1, T2, T3, T4, T5, T6, T7, T8, T9, T10, T11, T12&gt;(T1, T2, T3, T4, T5, T6, T7, T8, T9, T10, T11, T12)**
 
-Creates an [Entity](frent/entity) with the given component
+Creates an [Entity](./frent/entity) with the given component
 
 ```csharp
 public Entity Create<T1, T2, T3, T4, T5, T6, T7, T8, T9, T10, T11, T12>(T1 comp1, T2 comp2, T3 comp3, T4 comp4, T5 comp5, T6 comp6, T7 comp7, T8 comp8, T9 comp9, T10 comp10, T11 comp11, T12 comp12)
@@ -968,8 +968,8 @@ public Entity Create<T1, T2, T3, T4, T5, T6, T7, T8, T9, T10, T11, T12>(T1 comp1
 
 #### Returns
 
-[Entity](frent/entity)<br>
-An [Entity](frent/entity) that can be used to acsess the component data
+[Entity](./frent/entity)<br>
+An [Entity](./frent/entity) that can be used to acsess the component data
 
 ### **EnsureCapacity&lt;T1, T2, T3, T4, T5, T6, T7, T8, T9, T10, T11, T12&gt;(Int32)**
 
@@ -1012,7 +1012,7 @@ The number of entity slots to allocate for
 
 ### **Create&lt;T1, T2, T3, T4, T5, T6, T7, T8, T9, T10, T11, T12, T13&gt;(T1, T2, T3, T4, T5, T6, T7, T8, T9, T10, T11, T12, T13)**
 
-Creates an [Entity](frent/entity) with the given component
+Creates an [Entity](./frent/entity) with the given component
 
 ```csharp
 public Entity Create<T1, T2, T3, T4, T5, T6, T7, T8, T9, T10, T11, T12, T13>(T1 comp1, T2 comp2, T3 comp3, T4 comp4, T5 comp5, T6 comp6, T7 comp7, T8 comp8, T9 comp9, T10 comp10, T11 comp11, T12 comp12, T13 comp13)
@@ -1076,8 +1076,8 @@ public Entity Create<T1, T2, T3, T4, T5, T6, T7, T8, T9, T10, T11, T12, T13>(T1 
 
 #### Returns
 
-[Entity](frent/entity)<br>
-An [Entity](frent/entity) that can be used to acsess the component data
+[Entity](./frent/entity)<br>
+An [Entity](./frent/entity) that can be used to acsess the component data
 
 ### **EnsureCapacity&lt;T1, T2, T3, T4, T5, T6, T7, T8, T9, T10, T11, T12, T13&gt;(Int32)**
 
@@ -1122,7 +1122,7 @@ The number of entity slots to allocate for
 
 ### **Create&lt;T1, T2, T3, T4, T5, T6, T7, T8, T9, T10, T11, T12, T13, T14&gt;(T1, T2, T3, T4, T5, T6, T7, T8, T9, T10, T11, T12, T13, T14)**
 
-Creates an [Entity](frent/entity) with the given component
+Creates an [Entity](./frent/entity) with the given component
 
 ```csharp
 public Entity Create<T1, T2, T3, T4, T5, T6, T7, T8, T9, T10, T11, T12, T13, T14>(T1 comp1, T2 comp2, T3 comp3, T4 comp4, T5 comp5, T6 comp6, T7 comp7, T8 comp8, T9 comp9, T10 comp10, T11 comp11, T12 comp12, T13 comp13, T14 comp14)
@@ -1190,8 +1190,8 @@ public Entity Create<T1, T2, T3, T4, T5, T6, T7, T8, T9, T10, T11, T12, T13, T14
 
 #### Returns
 
-[Entity](frent/entity)<br>
-An [Entity](frent/entity) that can be used to acsess the component data
+[Entity](./frent/entity)<br>
+An [Entity](./frent/entity) that can be used to acsess the component data
 
 ### **EnsureCapacity&lt;T1, T2, T3, T4, T5, T6, T7, T8, T9, T10, T11, T12, T13, T14&gt;(Int32)**
 
@@ -1238,7 +1238,7 @@ The number of entity slots to allocate for
 
 ### **Create&lt;T1, T2, T3, T4, T5, T6, T7, T8, T9, T10, T11, T12, T13, T14, T15&gt;(T1, T2, T3, T4, T5, T6, T7, T8, T9, T10, T11, T12, T13, T14, T15)**
 
-Creates an [Entity](frent/entity) with the given component
+Creates an [Entity](./frent/entity) with the given component
 
 ```csharp
 public Entity Create<T1, T2, T3, T4, T5, T6, T7, T8, T9, T10, T11, T12, T13, T14, T15>(T1 comp1, T2 comp2, T3 comp3, T4 comp4, T5 comp5, T6 comp6, T7 comp7, T8 comp8, T9 comp9, T10 comp10, T11 comp11, T12 comp12, T13 comp13, T14 comp14, T15 comp15)
@@ -1310,8 +1310,8 @@ public Entity Create<T1, T2, T3, T4, T5, T6, T7, T8, T9, T10, T11, T12, T13, T14
 
 #### Returns
 
-[Entity](frent/entity)<br>
-An [Entity](frent/entity) that can be used to acsess the component data
+[Entity](./frent/entity)<br>
+An [Entity](./frent/entity) that can be used to acsess the component data
 
 ### **EnsureCapacity&lt;T1, T2, T3, T4, T5, T6, T7, T8, T9, T10, T11, T12, T13, T14, T15&gt;(Int32)**
 
@@ -1360,7 +1360,7 @@ The number of entity slots to allocate for
 
 ### **Create&lt;T1, T2, T3, T4, T5, T6, T7, T8, T9, T10, T11, T12, T13, T14, T15, T16&gt;(T1, T2, T3, T4, T5, T6, T7, T8, T9, T10, T11, T12, T13, T14, T15, T16)**
 
-Creates an [Entity](frent/entity) with the given component
+Creates an [Entity](./frent/entity) with the given component
 
 ```csharp
 public Entity Create<T1, T2, T3, T4, T5, T6, T7, T8, T9, T10, T11, T12, T13, T14, T15, T16>(T1 comp1, T2 comp2, T3 comp3, T4 comp4, T5 comp5, T6 comp6, T7 comp7, T8 comp8, T9 comp9, T10 comp10, T11 comp11, T12 comp12, T13 comp13, T14 comp14, T15 comp15, T16 comp16)
@@ -1436,8 +1436,8 @@ public Entity Create<T1, T2, T3, T4, T5, T6, T7, T8, T9, T10, T11, T12, T13, T14
 
 #### Returns
 
-[Entity](frent/entity)<br>
-An [Entity](frent/entity) that can be used to acsess the component data
+[Entity](./frent/entity)<br>
+An [Entity](./frent/entity) that can be used to acsess the component data
 
 ### **EnsureCapacity&lt;T1, T2, T3, T4, T5, T6, T7, T8, T9, T10, T11, T12, T13, T14, T15, T16&gt;(Int32)**
 

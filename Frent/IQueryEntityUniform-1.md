@@ -14,7 +14,7 @@ public interface IQueryEntityUniform<TUniform>
 
 `TUniform`<br>
 
-Attributes [NullableContextAttribute](https://docs.microsoft.com/en-us/dotnet/api/system.runtime.compilerservices.nullablecontextattribute)
+Attributes [NullableContextAttribute](./system/runtime/compilerservices/nullablecontextattribute)
 
 ## Methods
 
@@ -26,7 +26,7 @@ void Run(Entity entity, TUniform& uniform)
 
 #### Parameters
 
-`entity` [Entity](frent/entity)<br>
+`entity` [Entity](./frent/entity)<br>
 
 `uniform` TUniform&<br>
 

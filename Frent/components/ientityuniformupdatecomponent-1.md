@@ -14,7 +14,7 @@ public interface IEntityUniformUpdateComponent<TUniform> : IComponent
 
 `TUniform`<br>
 
-Implements [IComponent](frent/components/icomponent)
+Implements [IComponent](./frent/components/icomponent)
 
 ## Methods
 
@@ -26,7 +26,7 @@ void Update(Entity entity, TUniform& uniform)
 
 #### Parameters
 
-`entity` [Entity](frent/entity)<br>
+`entity` [Entity](./frent/entity)<br>
 
 `uniform` TUniform&<br>
 

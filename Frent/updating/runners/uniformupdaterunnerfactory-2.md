@@ -16,8 +16,8 @@ public class UniformUpdateRunnerFactory<TComp, TUniform> : Frent.Updating.ICompo
 
 `TUniform`<br>
 
-Inheritance [Object](https://docs.microsoft.com/en-us/dotnet/api/system.object) → [UniformUpdateRunnerFactory&lt;TComp, TUniform&gt;](frent/updating/runners/uniformupdaterunnerfactory-2)<br>
-Implements [IComponentRunnerFactory](frent/updating/icomponentrunnerfactory), IComponentRunnerFactory&lt;TComp&gt;
+Inheritance [Object](https://docs.microsoft.com/en-us/dotnet/api/system.object) → [UniformUpdateRunnerFactory&lt;TComp, TUniform&gt;](./frent/updating/runners/uniformupdaterunnerfactory-2)<br>
+Implements [IComponentRunnerFactory](./frent/updating/icomponentrunnerfactory), IComponentRunnerFactory&lt;TComp&gt;
 
 ## Constructors
 

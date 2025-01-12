@@ -10,8 +10,8 @@ Namespace: Frent
 public static class WorldStructQueryExtensions
 ```
 
-Inheritance [Object](https://docs.microsoft.com/en-us/dotnet/api/system.object) → [WorldStructQueryExtensions](frent/worldstructqueryextensions)<br>
-Attributes [NullableContextAttribute](https://docs.microsoft.com/en-us/dotnet/api/system.runtime.compilerservices.nullablecontextattribute), [NullableAttribute](https://docs.microsoft.com/en-us/dotnet/api/system.runtime.compilerservices.nullableattribute), [ExtensionAttribute](https://docs.microsoft.com/en-us/dotnet/api/system.runtime.compilerservices.extensionattribute), [VariadicAttribute](frent/variadic/generator/variadicattribute), [VariadicAttribute](frent/variadic/generator/variadicattribute), [VariadicAttribute](frent/variadic/generator/variadicattribute), [VariadicAttribute](frent/variadic/generator/variadicattribute), [VariadicAttribute](frent/variadic/generator/variadicattribute), [VariadicAttribute](frent/variadic/generator/variadicattribute), [VariadicAttribute](frent/variadic/generator/variadicattribute), [VariadicAttribute](frent/variadic/generator/variadicattribute), [VariadicAttribute](frent/variadic/generator/variadicattribute), [VariadicAttribute](frent/variadic/generator/variadicattribute), [VariadicAttribute](frent/variadic/generator/variadicattribute), [VariadicAttribute](frent/variadic/generator/variadicattribute)
+Inheritance [Object](https://docs.microsoft.com/en-us/dotnet/api/system.object) → [WorldStructQueryExtensions](./frent/worldstructqueryextensions)<br>
+Attributes [NullableContextAttribute](./system/runtime/compilerservices/nullablecontextattribute), [NullableAttribute](./system/runtime/compilerservices/nullableattribute), [ExtensionAttribute](https://docs.microsoft.com/en-us/dotnet/api/system.runtime.compilerservices.extensionattribute), [VariadicAttribute](./frent/variadic/generator/variadicattribute), [VariadicAttribute](./frent/variadic/generator/variadicattribute), [VariadicAttribute](./frent/variadic/generator/variadicattribute), [VariadicAttribute](./frent/variadic/generator/variadicattribute), [VariadicAttribute](./frent/variadic/generator/variadicattribute), [VariadicAttribute](./frent/variadic/generator/variadicattribute), [VariadicAttribute](./frent/variadic/generator/variadicattribute), [VariadicAttribute](./frent/variadic/generator/variadicattribute), [VariadicAttribute](./frent/variadic/generator/variadicattribute), [VariadicAttribute](./frent/variadic/generator/variadicattribute), [VariadicAttribute](./frent/variadic/generator/variadicattribute), [VariadicAttribute](./frent/variadic/generator/variadicattribute)
 
 ## Methods
 
@@ -27,7 +27,7 @@ public static void InlineQuery<TQuery>(World world, TQuery onEach)
 
 #### Parameters
 
-`world` [World](frent/world)<br>
+`world` [World](./frent/world)<br>
 
 `onEach` TQuery<br>
 
@@ -45,7 +45,7 @@ public static void InlineQueryUniform<TQuery, TUniform>(World world, TQuery onEa
 
 #### Parameters
 
-`world` [World](frent/world)<br>
+`world` [World](./frent/world)<br>
 
 `onEach` TQuery<br>
 
@@ -63,7 +63,7 @@ public static void InlineQuery<TQuery, T>(World world, TQuery onEach)
 
 #### Parameters
 
-`world` [World](frent/world)<br>
+`world` [World](./frent/world)<br>
 
 `onEach` TQuery<br>
 
@@ -81,7 +81,7 @@ public static void InlineQueryEntity<TQuery, T>(World world, TQuery onEach)
 
 #### Parameters
 
-`world` [World](frent/world)<br>
+`world` [World](./frent/world)<br>
 
 `onEach` TQuery<br>
 
@@ -101,7 +101,7 @@ public static void InlineQueryEntityUniform<TQuery, TUniform, T>(World world, TQ
 
 #### Parameters
 
-`world` [World](frent/world)<br>
+`world` [World](./frent/world)<br>
 
 `onEach` TQuery<br>
 
@@ -121,7 +121,7 @@ public static void InlineQueryUniform<TQuery, TUniform, T>(World world, TQuery o
 
 #### Parameters
 
-`world` [World](frent/world)<br>
+`world` [World](./frent/world)<br>
 
 `onEach` TQuery<br>
 
@@ -141,7 +141,7 @@ public static void InlineQuery<TQuery, T1, T2>(World world, TQuery onEach)
 
 #### Parameters
 
-`world` [World](frent/world)<br>
+`world` [World](./frent/world)<br>
 
 `onEach` TQuery<br>
 
@@ -161,7 +161,7 @@ public static void InlineQueryEntity<TQuery, T1, T2>(World world, TQuery onEach)
 
 #### Parameters
 
-`world` [World](frent/world)<br>
+`world` [World](./frent/world)<br>
 
 `onEach` TQuery<br>
 
@@ -183,7 +183,7 @@ public static void InlineQueryEntityUniform<TQuery, TUniform, T1, T2>(World worl
 
 #### Parameters
 
-`world` [World](frent/world)<br>
+`world` [World](./frent/world)<br>
 
 `onEach` TQuery<br>
 
@@ -205,7 +205,7 @@ public static void InlineQueryUniform<TQuery, TUniform, T1, T2>(World world, TQu
 
 #### Parameters
 
-`world` [World](frent/world)<br>
+`world` [World](./frent/world)<br>
 
 `onEach` TQuery<br>
 
@@ -227,7 +227,7 @@ public static void InlineQuery<TQuery, T1, T2, T3>(World world, TQuery onEach)
 
 #### Parameters
 
-`world` [World](frent/world)<br>
+`world` [World](./frent/world)<br>
 
 `onEach` TQuery<br>
 
@@ -249,7 +249,7 @@ public static void InlineQueryEntity<TQuery, T1, T2, T3>(World world, TQuery onE
 
 #### Parameters
 
-`world` [World](frent/world)<br>
+`world` [World](./frent/world)<br>
 
 `onEach` TQuery<br>
 
@@ -273,7 +273,7 @@ public static void InlineQueryEntityUniform<TQuery, TUniform, T1, T2, T3>(World 
 
 #### Parameters
 
-`world` [World](frent/world)<br>
+`world` [World](./frent/world)<br>
 
 `onEach` TQuery<br>
 
@@ -297,7 +297,7 @@ public static void InlineQueryUniform<TQuery, TUniform, T1, T2, T3>(World world,
 
 #### Parameters
 
-`world` [World](frent/world)<br>
+`world` [World](./frent/world)<br>
 
 `onEach` TQuery<br>
 
@@ -321,7 +321,7 @@ public static void InlineQuery<TQuery, T1, T2, T3, T4>(World world, TQuery onEac
 
 #### Parameters
 
-`world` [World](frent/world)<br>
+`world` [World](./frent/world)<br>
 
 `onEach` TQuery<br>
 
@@ -345,7 +345,7 @@ public static void InlineQueryEntity<TQuery, T1, T2, T3, T4>(World world, TQuery
 
 #### Parameters
 
-`world` [World](frent/world)<br>
+`world` [World](./frent/world)<br>
 
 `onEach` TQuery<br>
 
@@ -371,7 +371,7 @@ public static void InlineQueryEntityUniform<TQuery, TUniform, T1, T2, T3, T4>(Wo
 
 #### Parameters
 
-`world` [World](frent/world)<br>
+`world` [World](./frent/world)<br>
 
 `onEach` TQuery<br>
 
@@ -397,7 +397,7 @@ public static void InlineQueryUniform<TQuery, TUniform, T1, T2, T3, T4>(World wo
 
 #### Parameters
 
-`world` [World](frent/world)<br>
+`world` [World](./frent/world)<br>
 
 `onEach` TQuery<br>
 
@@ -423,7 +423,7 @@ public static void InlineQuery<TQuery, T1, T2, T3, T4, T5>(World world, TQuery o
 
 #### Parameters
 
-`world` [World](frent/world)<br>
+`world` [World](./frent/world)<br>
 
 `onEach` TQuery<br>
 
@@ -449,7 +449,7 @@ public static void InlineQueryEntity<TQuery, T1, T2, T3, T4, T5>(World world, TQ
 
 #### Parameters
 
-`world` [World](frent/world)<br>
+`world` [World](./frent/world)<br>
 
 `onEach` TQuery<br>
 
@@ -477,7 +477,7 @@ public static void InlineQueryEntityUniform<TQuery, TUniform, T1, T2, T3, T4, T5
 
 #### Parameters
 
-`world` [World](frent/world)<br>
+`world` [World](./frent/world)<br>
 
 `onEach` TQuery<br>
 
@@ -505,7 +505,7 @@ public static void InlineQueryUniform<TQuery, TUniform, T1, T2, T3, T4, T5>(Worl
 
 #### Parameters
 
-`world` [World](frent/world)<br>
+`world` [World](./frent/world)<br>
 
 `onEach` TQuery<br>
 
@@ -533,7 +533,7 @@ public static void InlineQuery<TQuery, T1, T2, T3, T4, T5, T6>(World world, TQue
 
 #### Parameters
 
-`world` [World](frent/world)<br>
+`world` [World](./frent/world)<br>
 
 `onEach` TQuery<br>
 
@@ -561,7 +561,7 @@ public static void InlineQueryEntity<TQuery, T1, T2, T3, T4, T5, T6>(World world
 
 #### Parameters
 
-`world` [World](frent/world)<br>
+`world` [World](./frent/world)<br>
 
 `onEach` TQuery<br>
 
@@ -591,7 +591,7 @@ public static void InlineQueryEntityUniform<TQuery, TUniform, T1, T2, T3, T4, T5
 
 #### Parameters
 
-`world` [World](frent/world)<br>
+`world` [World](./frent/world)<br>
 
 `onEach` TQuery<br>
 
@@ -621,7 +621,7 @@ public static void InlineQueryUniform<TQuery, TUniform, T1, T2, T3, T4, T5, T6>(
 
 #### Parameters
 
-`world` [World](frent/world)<br>
+`world` [World](./frent/world)<br>
 
 `onEach` TQuery<br>
 
@@ -651,7 +651,7 @@ public static void InlineQuery<TQuery, T1, T2, T3, T4, T5, T6, T7>(World world, 
 
 #### Parameters
 
-`world` [World](frent/world)<br>
+`world` [World](./frent/world)<br>
 
 `onEach` TQuery<br>
 
@@ -681,7 +681,7 @@ public static void InlineQueryEntity<TQuery, T1, T2, T3, T4, T5, T6, T7>(World w
 
 #### Parameters
 
-`world` [World](frent/world)<br>
+`world` [World](./frent/world)<br>
 
 `onEach` TQuery<br>
 
@@ -713,7 +713,7 @@ public static void InlineQueryEntityUniform<TQuery, TUniform, T1, T2, T3, T4, T5
 
 #### Parameters
 
-`world` [World](frent/world)<br>
+`world` [World](./frent/world)<br>
 
 `onEach` TQuery<br>
 
@@ -745,7 +745,7 @@ public static void InlineQueryUniform<TQuery, TUniform, T1, T2, T3, T4, T5, T6, 
 
 #### Parameters
 
-`world` [World](frent/world)<br>
+`world` [World](./frent/world)<br>
 
 `onEach` TQuery<br>
 
@@ -777,7 +777,7 @@ public static void InlineQuery<TQuery, T1, T2, T3, T4, T5, T6, T7, T8>(World wor
 
 #### Parameters
 
-`world` [World](frent/world)<br>
+`world` [World](./frent/world)<br>
 
 `onEach` TQuery<br>
 
@@ -809,7 +809,7 @@ public static void InlineQueryEntity<TQuery, T1, T2, T3, T4, T5, T6, T7, T8>(Wor
 
 #### Parameters
 
-`world` [World](frent/world)<br>
+`world` [World](./frent/world)<br>
 
 `onEach` TQuery<br>
 
@@ -843,7 +843,7 @@ public static void InlineQueryEntityUniform<TQuery, TUniform, T1, T2, T3, T4, T5
 
 #### Parameters
 
-`world` [World](frent/world)<br>
+`world` [World](./frent/world)<br>
 
 `onEach` TQuery<br>
 
@@ -877,7 +877,7 @@ public static void InlineQueryUniform<TQuery, TUniform, T1, T2, T3, T4, T5, T6, 
 
 #### Parameters
 
-`world` [World](frent/world)<br>
+`world` [World](./frent/world)<br>
 
 `onEach` TQuery<br>
 
@@ -911,7 +911,7 @@ public static void InlineQuery<TQuery, T1, T2, T3, T4, T5, T6, T7, T8, T9>(World
 
 #### Parameters
 
-`world` [World](frent/world)<br>
+`world` [World](./frent/world)<br>
 
 `onEach` TQuery<br>
 
@@ -945,7 +945,7 @@ public static void InlineQueryEntity<TQuery, T1, T2, T3, T4, T5, T6, T7, T8, T9>
 
 #### Parameters
 
-`world` [World](frent/world)<br>
+`world` [World](./frent/world)<br>
 
 `onEach` TQuery<br>
 
@@ -981,7 +981,7 @@ public static void InlineQueryEntityUniform<TQuery, TUniform, T1, T2, T3, T4, T5
 
 #### Parameters
 
-`world` [World](frent/world)<br>
+`world` [World](./frent/world)<br>
 
 `onEach` TQuery<br>
 
@@ -1017,7 +1017,7 @@ public static void InlineQueryUniform<TQuery, TUniform, T1, T2, T3, T4, T5, T6, 
 
 #### Parameters
 
-`world` [World](frent/world)<br>
+`world` [World](./frent/world)<br>
 
 `onEach` TQuery<br>
 
@@ -1053,7 +1053,7 @@ public static void InlineQuery<TQuery, T1, T2, T3, T4, T5, T6, T7, T8, T9, T10>(
 
 #### Parameters
 
-`world` [World](frent/world)<br>
+`world` [World](./frent/world)<br>
 
 `onEach` TQuery<br>
 
@@ -1089,7 +1089,7 @@ public static void InlineQueryEntity<TQuery, T1, T2, T3, T4, T5, T6, T7, T8, T9,
 
 #### Parameters
 
-`world` [World](frent/world)<br>
+`world` [World](./frent/world)<br>
 
 `onEach` TQuery<br>
 
@@ -1127,7 +1127,7 @@ public static void InlineQueryEntityUniform<TQuery, TUniform, T1, T2, T3, T4, T5
 
 #### Parameters
 
-`world` [World](frent/world)<br>
+`world` [World](./frent/world)<br>
 
 `onEach` TQuery<br>
 
@@ -1165,7 +1165,7 @@ public static void InlineQueryUniform<TQuery, TUniform, T1, T2, T3, T4, T5, T6, 
 
 #### Parameters
 
-`world` [World](frent/world)<br>
+`world` [World](./frent/world)<br>
 
 `onEach` TQuery<br>
 
@@ -1203,7 +1203,7 @@ public static void InlineQuery<TQuery, T1, T2, T3, T4, T5, T6, T7, T8, T9, T10, 
 
 #### Parameters
 
-`world` [World](frent/world)<br>
+`world` [World](./frent/world)<br>
 
 `onEach` TQuery<br>
 
@@ -1241,7 +1241,7 @@ public static void InlineQueryEntity<TQuery, T1, T2, T3, T4, T5, T6, T7, T8, T9,
 
 #### Parameters
 
-`world` [World](frent/world)<br>
+`world` [World](./frent/world)<br>
 
 `onEach` TQuery<br>
 
@@ -1281,7 +1281,7 @@ public static void InlineQueryEntityUniform<TQuery, TUniform, T1, T2, T3, T4, T5
 
 #### Parameters
 
-`world` [World](frent/world)<br>
+`world` [World](./frent/world)<br>
 
 `onEach` TQuery<br>
 
@@ -1321,7 +1321,7 @@ public static void InlineQueryUniform<TQuery, TUniform, T1, T2, T3, T4, T5, T6, 
 
 #### Parameters
 
-`world` [World](frent/world)<br>
+`world` [World](./frent/world)<br>
 
 `onEach` TQuery<br>
 
@@ -1361,7 +1361,7 @@ public static void InlineQuery<TQuery, T1, T2, T3, T4, T5, T6, T7, T8, T9, T10, 
 
 #### Parameters
 
-`world` [World](frent/world)<br>
+`world` [World](./frent/world)<br>
 
 `onEach` TQuery<br>
 
@@ -1401,7 +1401,7 @@ public static void InlineQueryEntity<TQuery, T1, T2, T3, T4, T5, T6, T7, T8, T9,
 
 #### Parameters
 
-`world` [World](frent/world)<br>
+`world` [World](./frent/world)<br>
 
 `onEach` TQuery<br>
 
@@ -1443,7 +1443,7 @@ public static void InlineQueryEntityUniform<TQuery, TUniform, T1, T2, T3, T4, T5
 
 #### Parameters
 
-`world` [World](frent/world)<br>
+`world` [World](./frent/world)<br>
 
 `onEach` TQuery<br>
 
@@ -1485,7 +1485,7 @@ public static void InlineQueryUniform<TQuery, TUniform, T1, T2, T3, T4, T5, T6, 
 
 #### Parameters
 
-`world` [World](frent/world)<br>
+`world` [World](./frent/world)<br>
 
 `onEach` TQuery<br>
 
@@ -1527,7 +1527,7 @@ public static void InlineQuery<TQuery, T1, T2, T3, T4, T5, T6, T7, T8, T9, T10, 
 
 #### Parameters
 
-`world` [World](frent/world)<br>
+`world` [World](./frent/world)<br>
 
 `onEach` TQuery<br>
 
@@ -1569,7 +1569,7 @@ public static void InlineQueryEntity<TQuery, T1, T2, T3, T4, T5, T6, T7, T8, T9,
 
 #### Parameters
 
-`world` [World](frent/world)<br>
+`world` [World](./frent/world)<br>
 
 `onEach` TQuery<br>
 
@@ -1613,7 +1613,7 @@ public static void InlineQueryEntityUniform<TQuery, TUniform, T1, T2, T3, T4, T5
 
 #### Parameters
 
-`world` [World](frent/world)<br>
+`world` [World](./frent/world)<br>
 
 `onEach` TQuery<br>
 
@@ -1657,7 +1657,7 @@ public static void InlineQueryUniform<TQuery, TUniform, T1, T2, T3, T4, T5, T6, 
 
 #### Parameters
 
-`world` [World](frent/world)<br>
+`world` [World](./frent/world)<br>
 
 `onEach` TQuery<br>
 
@@ -1701,7 +1701,7 @@ public static void InlineQuery<TQuery, T1, T2, T3, T4, T5, T6, T7, T8, T9, T10, 
 
 #### Parameters
 
-`world` [World](frent/world)<br>
+`world` [World](./frent/world)<br>
 
 `onEach` TQuery<br>
 
@@ -1745,7 +1745,7 @@ public static void InlineQueryEntity<TQuery, T1, T2, T3, T4, T5, T6, T7, T8, T9,
 
 #### Parameters
 
-`world` [World](frent/world)<br>
+`world` [World](./frent/world)<br>
 
 `onEach` TQuery<br>
 
@@ -1791,7 +1791,7 @@ public static void InlineQueryEntityUniform<TQuery, TUniform, T1, T2, T3, T4, T5
 
 #### Parameters
 
-`world` [World](frent/world)<br>
+`world` [World](./frent/world)<br>
 
 `onEach` TQuery<br>
 
@@ -1837,7 +1837,7 @@ public static void InlineQueryUniform<TQuery, TUniform, T1, T2, T3, T4, T5, T6, 
 
 #### Parameters
 
-`world` [World](frent/world)<br>
+`world` [World](./frent/world)<br>
 
 `onEach` TQuery<br>
 
@@ -1883,7 +1883,7 @@ public static void InlineQuery<TQuery, T1, T2, T3, T4, T5, T6, T7, T8, T9, T10, 
 
 #### Parameters
 
-`world` [World](frent/world)<br>
+`world` [World](./frent/world)<br>
 
 `onEach` TQuery<br>
 
@@ -1929,7 +1929,7 @@ public static void InlineQueryEntity<TQuery, T1, T2, T3, T4, T5, T6, T7, T8, T9,
 
 #### Parameters
 
-`world` [World](frent/world)<br>
+`world` [World](./frent/world)<br>
 
 `onEach` TQuery<br>
 
@@ -1977,7 +1977,7 @@ public static void InlineQueryEntityUniform<TQuery, TUniform, T1, T2, T3, T4, T5
 
 #### Parameters
 
-`world` [World](frent/world)<br>
+`world` [World](./frent/world)<br>
 
 `onEach` TQuery<br>
 
@@ -2025,7 +2025,7 @@ public static void InlineQueryUniform<TQuery, TUniform, T1, T2, T3, T4, T5, T6, 
 
 #### Parameters
 
-`world` [World](frent/world)<br>
+`world` [World](./frent/world)<br>
 
 `onEach` TQuery<br>
 
@@ -2073,7 +2073,7 @@ public static void InlineQuery<TQuery, T1, T2, T3, T4, T5, T6, T7, T8, T9, T10, 
 
 #### Parameters
 
-`world` [World](frent/world)<br>
+`world` [World](./frent/world)<br>
 
 `onEach` TQuery<br>
 
@@ -2121,7 +2121,7 @@ public static void InlineQueryEntity<TQuery, T1, T2, T3, T4, T5, T6, T7, T8, T9,
 
 #### Parameters
 
-`world` [World](frent/world)<br>
+`world` [World](./frent/world)<br>
 
 `onEach` TQuery<br>
 
@@ -2171,7 +2171,7 @@ public static void InlineQueryEntityUniform<TQuery, TUniform, T1, T2, T3, T4, T5
 
 #### Parameters
 
-`world` [World](frent/world)<br>
+`world` [World](./frent/world)<br>
 
 `onEach` TQuery<br>
 
@@ -2221,7 +2221,7 @@ public static void InlineQueryUniform<TQuery, TUniform, T1, T2, T3, T4, T5, T6, 
 
 #### Parameters
 
-`world` [World](frent/world)<br>
+`world` [World](./frent/world)<br>
 
 `onEach` TQuery<br>
 

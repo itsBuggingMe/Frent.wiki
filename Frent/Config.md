@@ -6,14 +6,14 @@
 
 Namespace: Frent
 
-Config information for a [World](frent/world)
+Config information for a [World](./frent/world)
 
 ```csharp
 public class Config
 ```
 
-Inheritance [Object](https://docs.microsoft.com/en-us/dotnet/api/system.object) → [Config](frent/config)<br>
-Attributes [NullableContextAttribute](https://docs.microsoft.com/en-us/dotnet/api/system.runtime.compilerservices.nullablecontextattribute), [NullableAttribute](https://docs.microsoft.com/en-us/dotnet/api/system.runtime.compilerservices.nullableattribute)
+Inheritance [Object](https://docs.microsoft.com/en-us/dotnet/api/system.object) → [Config](./frent/config)<br>
+Attributes [NullableContextAttribute](./system/runtime/compilerservices/nullablecontextattribute), [NullableAttribute](./system/runtime/compilerservices/nullableattribute)
 
 ## Properties
 
@@ -31,7 +31,7 @@ public int ThreadCount { get; }
 
 ### **MultiThreadedUpdate**
 
-Whether or not to multithread [World.Update()](frent/world#update)
+Whether or not to multithread [World.Update()](./frent/world#update)
 
 ```csharp
 public bool MultiThreadedUpdate { get; }
@@ -51,7 +51,7 @@ public static Config Multithreaded { get; }
 
 #### Property Value
 
-[Config](frent/config)<br>
+[Config](./frent/config)<br>
 
 ### **Singlethreaded**
 
@@ -63,13 +63,13 @@ public static Config Singlethreaded { get; }
 
 #### Property Value
 
-[Config](frent/config)<br>
+[Config](./frent/config)<br>
 
 ## Constructors
 
 ### **Config(Int32, Boolean)**
 
-Config information for a [World](frent/world)
+Config information for a [World](./frent/world)
 
 ```csharp
 public Config(int threadCount, bool multiThreadedUpdate)
@@ -81,7 +81,7 @@ public Config(int threadCount, bool multiThreadedUpdate)
 The number of threads to use when multithreading
 
 `multiThreadedUpdate` [Boolean](https://docs.microsoft.com/en-us/dotnet/api/system.boolean)<br>
-Whether or not to multithread [World.Update()](frent/world#update)
+Whether or not to multithread [World.Update()](./frent/world#update)
 
 ---
 

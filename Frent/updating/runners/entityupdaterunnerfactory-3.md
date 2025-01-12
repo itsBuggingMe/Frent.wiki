@@ -18,9 +18,9 @@ public class EntityUpdateRunnerFactory<TComp, TArg1, TArg2> : Frent.Updating.ICo
 
 `TArg2`<br>
 
-Inheritance [Object](https://docs.microsoft.com/en-us/dotnet/api/system.object) → [EntityUpdateRunnerFactory&lt;TComp, TArg1, TArg2&gt;](frent/updating/runners/entityupdaterunnerfactory-3)<br>
-Implements [IComponentRunnerFactory](frent/updating/icomponentrunnerfactory), IComponentRunnerFactory&lt;TComp&gt;<br>
-Attributes [VariadicAttribute](frent/variadic/generator/variadicattribute)
+Inheritance [Object](https://docs.microsoft.com/en-us/dotnet/api/system.object) → [EntityUpdateRunnerFactory&lt;TComp, TArg1, TArg2&gt;](./frent/updating/runners/entityupdaterunnerfactory-3)<br>
+Implements [IComponentRunnerFactory](./frent/updating/icomponentrunnerfactory), IComponentRunnerFactory&lt;TComp&gt;<br>
+Attributes [VariadicAttribute](./frent/variadic/generator/variadicattribute)
 
 ## Constructors
 

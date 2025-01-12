@@ -24,9 +24,9 @@ public class EntityUpdateRunnerFactory<TComp, TArg1, TArg2, TArg3, TArg4, TArg5>
 
 `TArg5`<br>
 
-Inheritance [Object](https://docs.microsoft.com/en-us/dotnet/api/system.object) → [EntityUpdateRunnerFactory&lt;TComp, TArg1, TArg2, TArg3, TArg4, TArg5&gt;](frent/updating/runners/entityupdaterunnerfactory-6)<br>
-Implements [IComponentRunnerFactory](frent/updating/icomponentrunnerfactory), IComponentRunnerFactory&lt;TComp&gt;<br>
-Attributes [NullableContextAttribute](https://docs.microsoft.com/en-us/dotnet/api/system.runtime.compilerservices.nullablecontextattribute), [NullableAttribute](https://docs.microsoft.com/en-us/dotnet/api/system.runtime.compilerservices.nullableattribute), [VariadicAttribute](frent/variadic/generator/variadicattribute)
+Inheritance [Object](https://docs.microsoft.com/en-us/dotnet/api/system.object) → [EntityUpdateRunnerFactory&lt;TComp, TArg1, TArg2, TArg3, TArg4, TArg5&gt;](./frent/updating/runners/entityupdaterunnerfactory-6)<br>
+Implements [IComponentRunnerFactory](./frent/updating/icomponentrunnerfactory), IComponentRunnerFactory&lt;TComp&gt;<br>
+Attributes [NullableContextAttribute](./system/runtime/compilerservices/nullablecontextattribute), [NullableAttribute](./system/runtime/compilerservices/nullableattribute), [VariadicAttribute](./frent/variadic/generator/variadicattribute)
 
 ## Constructors
 

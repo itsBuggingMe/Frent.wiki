@@ -14,8 +14,8 @@ public class UpdateRunnerFactory<TComp> : Frent.Updating.IComponentRunnerFactory
 
 `TComp`<br>
 
-Inheritance [Object](https://docs.microsoft.com/en-us/dotnet/api/system.object) → [UpdateRunnerFactory&lt;TComp&gt;](frent/updating/runners/updaterunnerfactory-1)<br>
-Implements [IComponentRunnerFactory](frent/updating/icomponentrunnerfactory), IComponentRunnerFactory&lt;TComp&gt;
+Inheritance [Object](https://docs.microsoft.com/en-us/dotnet/api/system.object) → [UpdateRunnerFactory&lt;TComp&gt;](./frent/updating/runners/updaterunnerfactory-1)<br>
+Implements [IComponentRunnerFactory](./frent/updating/icomponentrunnerfactory), IComponentRunnerFactory&lt;TComp&gt;
 
 ## Constructors
 

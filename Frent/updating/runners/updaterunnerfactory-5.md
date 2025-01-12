@@ -22,9 +22,9 @@ public class UpdateRunnerFactory<TComp, TArg1, TArg2, TArg3, TArg4> : Frent.Upda
 
 `TArg4`<br>
 
-Inheritance [Object](https://docs.microsoft.com/en-us/dotnet/api/system.object) → [UpdateRunnerFactory&lt;TComp, TArg1, TArg2, TArg3, TArg4&gt;](frent/updating/runners/updaterunnerfactory-5)<br>
-Implements [IComponentRunnerFactory](frent/updating/icomponentrunnerfactory), IComponentRunnerFactory&lt;TComp&gt;<br>
-Attributes [NullableContextAttribute](https://docs.microsoft.com/en-us/dotnet/api/system.runtime.compilerservices.nullablecontextattribute), [NullableAttribute](https://docs.microsoft.com/en-us/dotnet/api/system.runtime.compilerservices.nullableattribute), [VariadicAttribute](frent/variadic/generator/variadicattribute)
+Inheritance [Object](https://docs.microsoft.com/en-us/dotnet/api/system.object) → [UpdateRunnerFactory&lt;TComp, TArg1, TArg2, TArg3, TArg4&gt;](./frent/updating/runners/updaterunnerfactory-5)<br>
+Implements [IComponentRunnerFactory](./frent/updating/icomponentrunnerfactory), IComponentRunnerFactory&lt;TComp&gt;<br>
+Attributes [NullableContextAttribute](./system/runtime/compilerservices/nullablecontextattribute), [NullableAttribute](./system/runtime/compilerservices/nullableattribute), [VariadicAttribute](./frent/variadic/generator/variadicattribute)
 
 ## Constructors
 

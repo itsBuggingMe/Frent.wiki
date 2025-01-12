@@ -18,9 +18,9 @@ public class UniformUpdateRunnerFactory<TComp, TUniform, TArg> : Frent.Updating.
 
 `TArg`<br>
 
-Inheritance [Object](https://docs.microsoft.com/en-us/dotnet/api/system.object) → [UniformUpdateRunnerFactory&lt;TComp, TUniform, TArg&gt;](frent/updating/runners/uniformupdaterunnerfactory-3)<br>
-Implements [IComponentRunnerFactory](frent/updating/icomponentrunnerfactory), IComponentRunnerFactory&lt;TComp&gt;<br>
-Attributes [VariadicAttribute](frent/variadic/generator/variadicattribute)
+Inheritance [Object](https://docs.microsoft.com/en-us/dotnet/api/system.object) → [UniformUpdateRunnerFactory&lt;TComp, TUniform, TArg&gt;](./frent/updating/runners/uniformupdaterunnerfactory-3)<br>
+Implements [IComponentRunnerFactory](./frent/updating/icomponentrunnerfactory), IComponentRunnerFactory&lt;TComp&gt;<br>
+Attributes [VariadicAttribute](./frent/variadic/generator/variadicattribute)
 
 ## Constructors
 

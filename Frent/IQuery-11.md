@@ -34,7 +34,7 @@ public interface IQuery<TArg1, TArg2, TArg3, TArg4, TArg5, TArg6, TArg7, TArg8, 
 
 `TArg11`<br>
 
-Attributes [NullableContextAttribute](https://docs.microsoft.com/en-us/dotnet/api/system.runtime.compilerservices.nullablecontextattribute), [VariadicAttribute](frent/variadic/generator/variadicattribute), [VariadicAttribute](frent/variadic/generator/variadicattribute)
+Attributes [NullableContextAttribute](./system/runtime/compilerservices/nullablecontextattribute), [VariadicAttribute](./frent/variadic/generator/variadicattribute), [VariadicAttribute](./frent/variadic/generator/variadicattribute)
 
 ## Methods
 

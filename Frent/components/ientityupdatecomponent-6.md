@@ -24,8 +24,8 @@ public interface IEntityUpdateComponent<TArg1, TArg2, TArg3, TArg4, TArg5, TArg6
 
 `TArg6`<br>
 
-Implements [IComponent](frent/components/icomponent)<br>
-Attributes [NullableContextAttribute](https://docs.microsoft.com/en-us/dotnet/api/system.runtime.compilerservices.nullablecontextattribute), [VariadicAttribute](frent/variadic/generator/variadicattribute), [VariadicAttribute](frent/variadic/generator/variadicattribute)
+Implements [IComponent](./frent/components/icomponent)<br>
+Attributes [NullableContextAttribute](./system/runtime/compilerservices/nullablecontextattribute), [VariadicAttribute](./frent/variadic/generator/variadicattribute), [VariadicAttribute](./frent/variadic/generator/variadicattribute)
 
 ## Methods
 
@@ -37,7 +37,7 @@ void Update(Entity entity, TArg1& arg1, TArg2& arg2, TArg3& arg3, TArg4& arg4, T
 
 #### Parameters
 
-`entity` [Entity](frent/entity)<br>
+`entity` [Entity](./frent/entity)<br>
 
 `arg1` TArg1&<br>
 
