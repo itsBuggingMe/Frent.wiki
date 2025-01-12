@@ -1,0 +1,55 @@
+[`< Back`](./)
+
+---
+
+# IQueryEntity&lt;TArg1, TArg2, TArg3, TArg4, TArg5, TArg6&gt;
+
+Namespace: Frent
+
+```csharp
+public interface IQueryEntity<TArg1, TArg2, TArg3, TArg4, TArg5, TArg6>
+```
+
+#### Type Parameters
+
+`TArg1`<br>
+
+`TArg2`<br>
+
+`TArg3`<br>
+
+`TArg4`<br>
+
+`TArg5`<br>
+
+`TArg6`<br>
+
+Attributes [NullableContextAttribute](https://docs.microsoft.com/en-us/dotnet/api/system.runtime.compilerservices.nullablecontextattribute), [VariadicAttribute](./frent.variadic.generator.variadicattribute), [VariadicAttribute](./frent.variadic.generator.variadicattribute)
+
+## Methods
+
+### **Run(Entity, TArg1&, TArg2&, TArg3&, TArg4&, TArg5&, TArg6&)**
+
+```csharp
+void Run(Entity entity, TArg1& arg1, TArg2& arg2, TArg3& arg3, TArg4& arg4, TArg5& arg5, TArg6& arg6)
+```
+
+#### Parameters
+
+`entity` [Entity](./frent.entity)<br>
+
+`arg1` TArg1&<br>
+
+`arg2` TArg2&<br>
+
+`arg3` TArg3&<br>
+
+`arg4` TArg4&<br>
+
+`arg5` TArg5&<br>
+
+`arg6` TArg6&<br>
+
+---
+
+[`< Back`](./)

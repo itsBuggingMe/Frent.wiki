@@ -1,0 +1,73 @@
+[`< Back`](./)
+
+---
+
+# IQuery&lt;TArg1, TArg2, TArg3, TArg4, TArg5, TArg6, TArg7, TArg8, TArg9, TArg10, TArg11&gt;
+
+Namespace: Frent
+
+```csharp
+public interface IQuery<TArg1, TArg2, TArg3, TArg4, TArg5, TArg6, TArg7, TArg8, TArg9, TArg10, TArg11>
+```
+
+#### Type Parameters
+
+`TArg1`<br>
+
+`TArg2`<br>
+
+`TArg3`<br>
+
+`TArg4`<br>
+
+`TArg5`<br>
+
+`TArg6`<br>
+
+`TArg7`<br>
+
+`TArg8`<br>
+
+`TArg9`<br>
+
+`TArg10`<br>
+
+`TArg11`<br>
+
+Attributes [NullableContextAttribute](https://docs.microsoft.com/en-us/dotnet/api/system.runtime.compilerservices.nullablecontextattribute), [VariadicAttribute](./frent.variadic.generator.variadicattribute), [VariadicAttribute](./frent.variadic.generator.variadicattribute)
+
+## Methods
+
+### **Run(TArg1&, TArg2&, TArg3&, TArg4&, TArg5&, TArg6&, TArg7&, TArg8&, TArg9&, TArg10&, TArg11&)**
+
+```csharp
+void Run(TArg1& arg1, TArg2& arg2, TArg3& arg3, TArg4& arg4, TArg5& arg5, TArg6& arg6, TArg7& arg7, TArg8& arg8, TArg9& arg9, TArg10& arg10, TArg11& arg11)
+```
+
+#### Parameters
+
+`arg1` TArg1&<br>
+
+`arg2` TArg2&<br>
+
+`arg3` TArg3&<br>
+
+`arg4` TArg4&<br>
+
+`arg5` TArg5&<br>
+
+`arg6` TArg6&<br>
+
+`arg7` TArg7&<br>
+
+`arg8` TArg8&<br>
+
+`arg9` TArg9&<br>
+
+`arg10` TArg10&<br>
+
+`arg11` TArg11&<br>
+
+---
+
+[`< Back`](./)
